@@ -132,7 +132,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CS46YTmivCCPFnmsySeAGTNkQnTjOS6q3tVNUBW342iaKa",
+"code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-high -novid -refresh 360 +mat_queue_mode 2 -d3d9ex -allow_third_party_software",
 "updated": "",
@@ -525,7 +525,7 @@
 },
 "anlelele": {
 "params": {
-"Команда": "Sashi",
+"Команда": "Astralis",
 "DPI": "800",
 "Частота мыши": "1000Hz",
 "Чувствительность мыши в игре": "1.35",
@@ -542,7 +542,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSUW82PjPDsM9Rxe5cA7nYYjFJziDNwXzjhOSXG2tS724T",
+"code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "+fps_max 0 -nojoy -novid -freq 360 -allow_third_party_software",
 "updated": "",
@@ -712,7 +712,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSw3CaWmBcxS4tZpp7HSRmxQzQUkEyLP26WZeSfdVHvisb",
+"code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -856,7 +856,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSAPSHpL7Cj9byQcWpuKA9UE5Ck7LMMMfh8EaAHPnV2ioM",
+"code": "CSepe68Cx8LHZFFYO2ZMaKRkqwmCT25UCO7a27qXqyCjhj",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -952,7 +952,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSiuObDzWBiXvWXr8UJU5TLsmhBNMJMBaH5AjAS63CFNqF",
+"code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "+fps_max 400 -freq 360 -console -novid -rate 786432 +cl_interp_ratio 1",
 "updated": "",
@@ -1367,7 +1367,7 @@
 },
 "boye": {
 "params": {
-"Категория": "Без команды",
+"Команда": "ASTRAL",
 "DPI": "400",
 "Частота мыши": "1000Hz",
 "Чувствительность мыши в игре": "1.6",
@@ -1384,7 +1384,7 @@
 "Offset Y": "-2",
 "Offset Z": "-2"
 },
-"code": "CSuZMjVAwnb7ZEyHOLcnTyuEBvzCb2FToPz7fJXweoOoie",
+"code": "CSfCzBXtiDAL65ZZWU5KE6BvLJ2BvFXzFeQM9iNqk3SMjc",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y -2; viewmodel_offset_z -2",
 "launch": "-console -allow_third_party_software +exec autoexec.cfg",
 "updated": "",
@@ -1436,7 +1436,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSUQRqY9NCOwK2JCZrQV77u3zEqXf7LYzomLKvrye9tq9f",
+"code": "CScztzKskMZQRmSPAN6NWfQSmVjEhdVNUaLGM8A9kLptja",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -1931,7 +1931,7 @@
 },
 "cej0t": {
 "params": {
-"Категория": "Без команды",
+"Команда": "ASTRAL",
 "DPI": "1600",
 "Частота мыши": "4000Hz",
 "Чувствительность мыши в игре": "0.475",
@@ -1942,10 +1942,14 @@
 "Разрешение": "1280 x 960",
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
-"Частота обновления": "360Hz"
+"Частота обновления": "360Hz",
+"FOV": "68",
+"Offset X": "2.5",
+"Offset Y": "0",
+"Offset Z": "-1.5"
 },
 "code": null,
-"vm": null,
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-refresh 360 -allow_third_party_softwares",
 "updated": "",
 "h1": "cej0t",
@@ -2009,13 +2013,13 @@
 "Соотношение сторон": "5:4",
 "Формат изображения": "Растянутое",
 "Частота обновления": "360Hz",
-"FOV": "68",
-"Offset X": "2.5",
-"Offset Y": "0",
-"Offset Z": "-1.5"
+"FOV": "63",
+"Offset X": "1",
+"Offset Y": "1",
+"Offset Z": "-1"
 },
-"code": null,
-"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
+"code": "CSOe3b99kdHzTfusQ35TR7vdXKoH6HUFuvWxYMZXshvmPG",
+"vm": "viewmodel_fov 63; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1",
 "launch": "-freq 360 -high -console -nojoy",
 "updated": "",
 "h1": "chelo",
@@ -2288,7 +2292,7 @@
 "Offset Y": "1",
 "Offset Z": "-1"
 },
-"code": "CStejk85HKs3b9f2kxrxEJxw2CtoiDGfk6vpWppWbAyyvP",
+"code": "CSVJwWES9WGLPHOjXLOUGtG4kFZtr5G4yMGuxBEdLfQbqE",
 "vm": "viewmodel_fov 65; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1",
 "launch": "-novid -console -d3d9ex",
 "updated": "",
@@ -2297,7 +2301,7 @@
 },
 "cooper": {
 "params": {
-"Категория": "Без команды",
+"Команда": "Swole Patrol",
 "DPI": "400",
 "Частота мыши": "1000Hz",
 "Чувствительность мыши в игре": "2",
@@ -2308,10 +2312,14 @@
 "Разрешение": "1280 x 960",
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
-"Частота обновления": "360Hz"
+"Частота обновления": "360Hz",
+"FOV": "68",
+"Offset X": "2.5",
+"Offset Y": "0",
+"Offset Z": "-1.5"
 },
-"code": null,
-"vm": null,
+"code": "CSoS2yrC6UE4Dp9imzb87i6XLBQVXk6eBTB6BJfmGBjwAc",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
 "h1": "Cooper",
@@ -2428,7 +2436,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": null,
+"code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -2682,7 +2690,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": null,
+"code": "CSzHcyfGcCx2WPTNPiOEf2sPBu2wXfxEUvM3r6d4eWmv9A",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -2782,7 +2790,7 @@
 "Offset Y": "2",
 "Offset Z": "-1.5"
 },
-"code": "CS964W7Q2kSmtfiFOZCoz5ZQY8MShdwjhVcbjQXGV5bq8E",
+"code": "CSM9yeif5somwBWXz5xPknj5SjSSH6vKEODqo6d4eWmv9A",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console -language english -rate 786432 -allow_third_party_software +clientport 2",
 "updated": "",
@@ -2942,10 +2950,14 @@
 "Разрешение": "1280 x 960",
 "Соотношение сторон": "4:3",
 "Формат изображения": "Черные полосы",
-"Частота обновления": "360Hz"
+"Частота обновления": "360Hz",
+"FOV": "68",
+"Offset X": "2.5",
+"Offset Y": "0",
+"Offset Z": "-1.5"
 },
-"code": null,
-"vm": null,
+"code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -novid -freq 360 -w 1280 -h 960 +clientport 27022",
 "updated": "",
 "h1": "device",
@@ -3040,7 +3052,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CS4NyroAB32xjVCCopJspkTATL64jEyaiFZhZe5sBOGRrB",
+"code": "CSiqdDO8CtBORNwHNSpDNnXjfGMCvefRVpuAjSHCOCrWhE",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-high -refresh 240 +mat_disable_fancy_blending +exec fps",
 "updated": "",
@@ -3490,7 +3502,7 @@
 "Offset Y": "2",
 "Offset Z": "-1"
 },
-"code": "CSvNakNXdDhUOyH2FvqenD9my7jfWYsNUqONKA9FQ8ABhm",
+"code": "CSHrfYQqns8zPwFnahNPSVcCkOdNX73BybwHMMRPVK6DJf",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 1; viewmodel_offset_y 2; viewmodel_offset_z -1",
 "launch": "-novid -freq 360 +mat_queue_mode 2 -nojoy +rate 128000 -high",
 "updated": "",
@@ -3708,7 +3720,7 @@
 "Offset Y": "-2",
 "Offset Z": "-1.5"
 },
-"code": null,
+"code": "CSE83y3sXYeOsFBZrHskPX8Q4svvSLEa43Kn2cRQOAh3HB",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y -2; viewmodel_offset_z -1.5",
 "launch": "-console",
 "updated": "",
@@ -3930,7 +3942,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSP3GsLLeDCK6a37Zcyctm3mnyzcRdPYDtuZbn6Q9K889e",
+"code": "CSr7iWfnsDYJpFY4i6MPUXnHnjLf59p2XYffChWhi5Gvre",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console -rate 786432 -d3d9ex +cl_interp_ratio 1 +mat_queue_mode 2 +fps_max 300",
 "updated": "",
@@ -3972,10 +3984,14 @@
 "Разрешение": "1280 x 960",
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
-"Частота обновления": "360Hz"
+"Частота обновления": "360Hz",
+"FOV": "68",
+"Offset X": "2.5",
+"Offset Y": "0",
+"Offset Z": "-1.5"
 },
-"code": null,
-"vm": null,
+"code": "CSZYJkBeDWZnTAYuic5WRGxArNQsA44tkbwDWbeiLZKGhF",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -novid -console",
 "updated": "",
 "h1": "fear",
@@ -4087,13 +4103,13 @@
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
 "Частота обновления": "360Hz",
-"FOV": "68",
-"Offset X": "2.5",
-"Offset Y": "0",
-"Offset Z": "-1.5"
+"FOV": "60",
+"Offset X": "2",
+"Offset Y": "2",
+"Offset Z": "-2"
 },
-"code": "CS8MpBe3QDWqM3qri5bVTEEibSm5p5aTNWM3bUC5bOHtnP",
-"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
+"code": "CSNwnFVVRJS6ELiuXro3UkaHapcCniCDV6sQJ72jcAh3Jc",
+"vm": "viewmodel_fov 60; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
 "h1": "FL1T",
@@ -4259,7 +4275,7 @@
 },
 "forester": {
 "params": {
-"Команда": "Butterfly",
+"Категория": "Без команды",
 "DPI": "800",
 "Частота мыши": "1000Hz",
 "Чувствительность мыши в игре": "0.7",
@@ -4276,7 +4292,7 @@
 "Offset Y": "2",
 "Offset Z": "-2"
 },
-"code": "CSj4KH79jcrRdPRRk4Joto8QAEWkG6LOSFPRChWhi5Gvre",
+"code": "CSriZOmRxzrAZr7DBHT49C3AjfqhRYvUFUBhsuFeK3RtnP",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "+cl_interp 0 +cl_interp_ratio 1 +rate 786432 +fps_max 0",
 "updated": "",
@@ -4350,7 +4366,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": null,
+"code": "CSdZFWJyPdozUcvJeHQMPqVQUdq9Q3bOuoCYHWowjtTSoN",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -4359,7 +4375,7 @@
 },
 "freakazoid": {
 "params": {
-"Категория": "Без команды",
+"Команда": "Swole Patrol",
 "DPI": "800",
 "Частота мыши": "2000Hz",
 "Чувствительность мыши в игре": "0.825",
@@ -4370,10 +4386,14 @@
 "Разрешение": "1280 x 960",
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
-"Частота обновления": "360Hz"
+"Частота обновления": "360Hz",
+"FOV": "68",
+"Offset X": "2.5",
+"Offset Y": "0",
+"Offset Z": "-1.5"
 },
-"code": null,
-"vm": null,
+"code": "CSQUbGHvkS2F7B9Oi2QR5weeeksWSktNv7OLQJQTi7QQHj",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
 "h1": "freakazoid",
@@ -4472,7 +4492,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CScXhZSHMUZNYVUac5ZDbGnwjtbwhSQoYtvymtMuZLrsXG",
+"code": "CSaAsoy9DT4B5riyhSW3nbE7EfjF5ib5psc4LDd7byXdxJ",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 +rate 786432 +fps_max 500",
 "updated": "",
@@ -4654,10 +4674,14 @@
 "Разрешение": "1280 x 960",
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
-"Частота обновления": "360Hz"
+"Частота обновления": "360Hz",
+"FOV": "68",
+"Offset X": "2",
+"Offset Y": "2",
+"Offset Z": "-1"
 },
-"code": null,
-"vm": null,
+"code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -1",
 "launch": "-nojoy -high +cl_threaded_bone_setup 1 -allow_third_party_software",
 "updated": "",
 "h1": "Gizmy",
@@ -5241,7 +5265,7 @@
 },
 "history": {
 "params": {
-"Команда": "Patins da Ferrari",
+"Команда": "9z Team",
 "DPI": "400",
 "Частота мыши": "1000Hz",
 "Чувствительность мыши в игре": "2",
@@ -5252,10 +5276,14 @@
 "Разрешение": "1280 x 960",
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
-"Частота обновления": "360Hz"
+"Частота обновления": "360Hz",
+"FOV": "68",
+"Offset X": "2.5",
+"Offset Y": "0",
+"Offset Z": "-1.5"
 },
-"code": null,
-"vm": null,
+"code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-allow_third_party_software -freq 360 +mat_queue_mode 2",
 "updated": "",
 "h1": "history",
@@ -5275,13 +5303,13 @@
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
 "Частота обновления": "360Hz",
-"FOV": "68",
-"Offset X": "2.5",
-"Offset Y": "0",
-"Offset Z": "-1.5"
+"FOV": "60",
+"Offset X": "1",
+"Offset Y": "1",
+"Offset Z": "-1"
 },
-"code": "CSDxmRM2T5RYmhcN3YFYJRrAxbNKoDANCQKo259ZssiFTY",
-"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
+"code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+"vm": "viewmodel_fov 60; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1",
 "launch": "-freq 360 + fps_max 999",
 "updated": "",
 "h1": "Hobbit",
@@ -5350,7 +5378,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSuQc9nWf6ZXCGMAHE9PmMYqkMxuPGiAXDM2cdhrCS38NN",
+"code": "CSyfsxdh9kMvqPPHKcFXdARD4iLPxwPLfLV2NVPFtYZVJe",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console -novid",
 "updated": "",
@@ -5376,7 +5404,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSuQc9nWf6ZXCGMAHE9PmMYqkMxuPGiAXDM2cdhrCS38NN",
+"code": "CSyfsxdh9kMvqPPHKcFXdARD4iLPxwPLfLV2NVPFtYZVJe",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console -novid",
 "updated": "",
@@ -5520,7 +5548,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSD3ijEpdhrdaCiHqhJMPdQxfBr36FeReLtPRTb9XZxLRf",
+"code": "CSRr9vkYvxysVvBtim8zbirJr5Rysuj7NT9CUFSHhUt9Gk",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -5540,10 +5568,14 @@
 "Разрешение": "1280 x 1024",
 "Соотношение сторон": "5:4",
 "Формат изображения": "Растянутое",
-"Частота обновления": "360Hz"
+"Частота обновления": "360Hz",
+"FOV": "60",
+"Offset X": "2.5",
+"Offset Y": "-2",
+"Offset Z": "-2"
 },
-"code": null,
-"vm": null,
+"code": "CSDnEmzG2nnusXh2PzbNvL8uW6n3xRGDi2dMcBsGpJyLnR",
+"vm": "viewmodel_fov 60; viewmodel_offset_x 2.5; viewmodel_offset_y -2; viewmodel_offset_z -2",
 "launch": "-nojoy -noaafonts +clientport 29027",
 "updated": "",
 "h1": "insani",
@@ -5682,7 +5714,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSLfGMnEFGA6xaJrOpDkmermQTJfddWKPTGGmO4SyxAppH",
+"code": "CShRKw4iuRavYQumGNHdDN7dsnFhRoENMYG6L4bkXrwZCW",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-language english +cl_interp_ratio 1 +fps_max 301 -console",
 "updated": "",
@@ -5870,7 +5902,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSUxjvBKxbaTKG5sfdufqzDvzeAiaTuveQmT6XFOvWmvAc",
+"code": "CSnnQS9nGDmSTWcOUhhHYtmHapcCniCDV6sQJ72jcAh3Jc",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -6163,13 +6195,13 @@
 "Соотношение сторон": "5:4",
 "Формат изображения": "Растянутое",
 "Частота обновления": "360Hz",
-"FOV": "68",
+"FOV": "60",
 "Offset X": "2.5",
-"Offset Y": "0",
-"Offset Z": "-1.5"
+"Offset Y": "2",
+"Offset Z": "-1.7999999523162842"
 },
-"code": "CSVC4HZMVUKTSTVTbpuTNLpYWo4NAzJBQ7jB4vkYqyCjhj",
-"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
+"code": "CSbn36zhLiLOdABrJZQE9xOHJJnQOm2xpEcrkKOeYAe4TV",
+"vm": "viewmodel_fov 60; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -1.8",
 "launch": "-novid -allow_third_party_software",
 "updated": "",
 "h1": "k4nfuz",
@@ -6618,7 +6650,7 @@
 "Offset Y": "2",
 "Offset Z": "-2"
 },
-"code": "CSkuMqwLWhdK3tRVnZiB2GQVhn8OPNn4P6F4EPmYSUF5WK",
+"code": "CSXiqHYcSvN52rSa7D9KxPK9chOHCews6XW6YbeiLZKGhF",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -6627,7 +6659,7 @@
 },
 "krad": {
 "params": {
-"Команда": "DEPO",
+"Команда": "ASTRAL",
 "DPI": "400",
 "Частота мыши": "1000Hz",
 "Чувствительность мыши в игре": "2.2",
@@ -6644,7 +6676,7 @@
 "Offset Y": "1",
 "Offset Z": "-2"
 },
-"code": "CSwYdNP4cHsCGdYH3nKVs2mfH8rr87XPzk6tOxoUEqWqCV",
+"code": "CS9ui8NFr7rANsuoGvQ9qbSC4htRQHeHBWzbFU2FGYXaRe",
 "vm": "viewmodel_fov 65; viewmodel_offset_x -0.5; viewmodel_offset_y 1; viewmodel_offset_z -2",
 "launch": "-language english +cl_interp_ratio 1 -freq 360 +fps_max 301 -console",
 "updated": "",
@@ -6653,7 +6685,7 @@
 },
 "kraghen": {
 "params": {
-"Команда": "9INE",
+"Категория": "Без команды",
 "DPI": "800",
 "Частота мыши": "2000Hz",
 "Чувствительность мыши в игре": "1",
@@ -6962,7 +6994,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSHMaMsuZ4tkuSMkpx6ajXU9XyuWcjcxMG5nKQKj8STPGH",
+"code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -novid -allow_third_party_software +mat_queue_mode 2 +cl_interp_ratio 1",
 "updated": "",
@@ -7119,7 +7151,7 @@
 },
 "l00m1": {
 "params": {
-"Категория": "Без команды",
+"Команда": "LFO 10",
 "DPI": "400",
 "Частота мыши": "1000Hz",
 "Чувствительность мыши в игре": "1.5",
@@ -7136,7 +7168,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSwmJUpTBewAa7bMMeK5M9ch4xzMLSyrLejunaxxJpQiZe",
+"code": "CSRvEVtji5i26hufcwpHCeZcjeyNRd6o2A7PZbeiLZKGhF",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -7581,13 +7613,13 @@
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
 "Частота обновления": "360Hz",
-"FOV": "63",
-"Offset X": "2",
-"Offset Y": "1",
+"FOV": "68",
+"Offset X": "2.5",
+"Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSYBGZsXE8EepJ6eNN2kHoZuU3vLo9dMfULKzhESkpATyF",
-"vm": "viewmodel_fov 63; viewmodel_offset_x 2; viewmodel_offset_y 1; viewmodel_offset_z -1.5",
+"code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
 "h1": "luchov",
@@ -7734,7 +7766,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSW4Y6X6Qse58XwQCbhdkYH6vyqUeRiJqGMfOMsHpVNd6N",
+"code": "CSRhLhv72RPrGePDC7oNF2oPUqSSqFczKTkhAQm8byXdxJ",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -8144,7 +8176,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSiDnZBAGGG7h4sbNXouhFjP8RZmKL63RyYpVutHodzbjb",
+"code": "CStO692WZw6PKTQF8CTqbdG66XaLaAokVbcY6pTwVZHHtZ",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -8187,13 +8219,13 @@
 "Соотношение сторон": "16:9",
 "Формат изображения": "Растянутое",
 "Частота обновления": "360Hz",
-"FOV": "68",
+"FOV": "60",
 "Offset X": "1",
 "Offset Y": "1",
 "Offset Z": "-1"
 },
-"code": "CSUYncMATQadNhmtDopEE2WPGZc3Bs3Lm8bCmMKweoOoie",
-"vm": "viewmodel_fov 68; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1",
+"code": "CS9z2AZNLAqMyivPrCovpbbONamLtvftja4CywchTa5S4V",
+"vm": "viewmodel_fov 60; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1",
 "launch": null,
 "updated": "",
 "h1": "max",
@@ -8673,7 +8705,7 @@
 },
 "moseyuh": {
 "params": {
-"Команда": "TYLOO",
+"Категория": "Без команды",
 "DPI": "800",
 "Частота мыши": "1000Hz",
 "Чувствительность мыши в игре": "1.27",
@@ -8690,7 +8722,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSM9yeif5somwBWXz5xPknj5SjSSH6vKEODqo6d4eWmv9A",
+"code": "CSQ2tO5DDT3Ci7t9dRtJBLhjXTQym4KjhvDTvKcAZRLNnR",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -8795,7 +8827,7 @@
 },
 "myltsi": {
 "params": {
-"Категория": "Без команды",
+"Команда": "HyperSpirit",
 "DPI": "800",
 "Частота мыши": "1000Hz",
 "Чувствительность мыши в игре": "1",
@@ -8812,7 +8844,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSyzBE6f5nUpOtb756vN7493fQGZ4XoTX7EhqWLumZLicT",
+"code": "CSi4KG2pUsGBuaYx3KwfL4bbrUZ8kbMGRRRDnBYTJtjhPn",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console -nojoy -allow_third_party_software",
 "updated": "",
@@ -8860,7 +8892,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CScJyMROjWz38LnaFTtXAWM4C6RfyFOQGZNJTt6SHBNp5Q",
+"code": "CSfUwyvLtARFJuQDtqfWmAua8OyHTCeyUrXLDOpcQoOohD",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -9008,7 +9040,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSWPGeYajpojH3bbuBd4qQzymN44JiquDNSTUZNxVvGZ2c",
+"code": "CSjD5zy43TAXHmGcCvZYiAaABqMZZhnknAqfoC9NB2xOym",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-language english +cl_interp_ratio 2",
 "updated": "",
@@ -9244,7 +9276,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSwqJn2T9WrDMXH2H874tXpbtUdO3AUAYBPuNWOELdcFWN",
+"code": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -9327,7 +9359,7 @@
 },
 "nicks": {
 "params": {
-"Команда": "Patins da Ferrari",
+"Категория": "Без команды",
 "DPI": "400",
 "Частота мыши": "1000Hz",
 "Чувствительность мыши в игре": "1.42",
@@ -9338,10 +9370,14 @@
 "Разрешение": "1280 x 960",
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
-"Частота обновления": "360Hz"
+"Частота обновления": "360Hz",
+"FOV": "68",
+"Offset X": "2.5",
+"Offset Y": "0",
+"Offset Z": "-1.5"
 },
-"code": null,
-"vm": null,
+"code": "CSFSeRKbPTW9uokYFQjqyiTGZLZWWqUxLALJc8dHV5bq8E",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
 "h1": "nicks",
@@ -9392,7 +9428,7 @@
 "Offset Y": "2",
 "Offset Z": "-2"
 },
-"code": "CSm4R3XnEeOOanJ92KXpSQoUAcjJbtJEhW8VT4sOFbWN9C",
+"code": "CSFW4qrpz6zk3sCOJevF2KdHWakKUKJVQ8O2SOpjKiwEMU",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "+fps_max 0 -novid -nojoy",
 "updated": "",
@@ -9648,10 +9684,14 @@
 "Разрешение": "1280 x 960",
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
-"Частота обновления": "360Hz"
+"Частота обновления": "360Hz",
+"FOV": "68",
+"Offset X": "2.5",
+"Offset Y": "0",
+"Offset Z": "-1.5"
 },
-"code": null,
-"vm": null,
+"code": "CSdGxSqoRFGzp4T5ESrXeqYNfUVFQf7hSJY8rTcXqyCjhj",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
 "h1": "nqz",
@@ -10066,7 +10106,7 @@
 "Offset Y": "2",
 "Offset Z": "-2"
 },
-"code": "CShA4vSMXW6OT6bdZpiatCOHvGSK4jJDqxTUmMkE9OAQRA",
+"code": "CSZ8i9XFHhJKmG5jFQOwertuuqr7kkafcTEqKpapcqCOrh",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "+mat_disable_fancy_blending 1",
 "updated": "",
@@ -10454,7 +10494,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": null,
+"code": "CSA27ke3j3WA4XH4Y4vab5nNn8Pvstw6YhZyZSmtAQCZQD",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -10640,10 +10680,14 @@
 "Разрешение": "1280 x 960",
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
-"Частота обновления": "360Hz"
+"Частота обновления": "360Hz",
+"FOV": "60",
+"Offset X": "2",
+"Offset Y": "-2",
+"Offset Z": "-2"
 },
-"code": null,
-"vm": null,
+"code": "CSnBAzYp5uNERqbePBrROJnWAHTV5Lop7nj4yGRzEYpX5R",
+"vm": "viewmodel_fov 60; viewmodel_offset_x 2; viewmodel_offset_y -2; viewmodel_offset_z -2",
 "launch": "-high -novid -freq 360",
 "updated": "",
 "h1": "rain",
@@ -10756,7 +10800,7 @@
 "Offset Y": "2",
 "Offset Z": "-2"
 },
-"code": null,
+"code": "CSH9vNGmptGZRzVVfiUcji9uHD3sa28RtpDy8P2Cjzwv3X",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -10826,7 +10870,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSqBHv7wPb4YZKipdBotZUVw8mTjOEh4mFRY5yniJrZDzi",
+"code": "CSvA37Mou5tyXnWY3mN5u6UpZsmo8ryb5XW8b4wJdmsO3Z",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console",
 "updated": "",
@@ -11150,7 +11194,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSHMaMsuZ4tkuSMkpx6ajXU9XyuWcjcxMG5nKQKj8STPGH",
+"code": "CSouSkYdNZe4u67ss9E4PovcsMn5tSQDk5RDreYxx3TodP",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-allow_third_party_software",
 "updated": "",
@@ -11224,7 +11268,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CS7S8BZh7rUZEzFuWuFHW6NC77rJidQWQQwPwqTTJtjhPn",
+"code": "CS44tQrbM4sQHOtNe58UdB5kDcNfrmB2i2Ucr6d4eWmv9A",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -novid -console",
 "updated": "",
@@ -11250,7 +11294,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSxJxY5w5K4FkuxFizBR3ftDtNaMQqoTxiJnqjaAaJhO9C",
+"code": "CSZC4snxBRqYe2PNRkbpjcqRdwXEcahLvu99AJOWJvbUHD",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 240 -novid -console -tickrate 128",
 "updated": "",
@@ -11302,7 +11346,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": null,
+"code": "CS3r5wO7L7veZc2z4TO2bJASxFEe8NqxywEkKtB6YXRivQ",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -11520,7 +11564,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSciAERaoPUEXmhDGX7MTBBVMZqajuVGaWNJ8QSdDhXwGF",
+"code": "CSzHcyfGcCx2WPTNPiOEf2sPBu2wXfxEUvM3r6d4eWmv9A",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console",
 "updated": "",
@@ -11846,10 +11890,14 @@
 "Разрешение": "1280 x 960",
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
-"Частота обновления": "360Hz"
+"Частота обновления": "360Hz",
+"FOV": "68",
+"Offset X": "2.5",
+"Offset Y": "0",
+"Offset Z": "-1.5"
 },
-"code": null,
-"vm": null,
+"code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 +cl_forcepreload 1 -console",
 "updated": "",
 "h1": "sirah",
@@ -11874,7 +11922,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSUxjvBKxbaTKG5sfdufqzDvzeAiaTuveQmT6XFOvWmvAc",
+"code": "CStBUFNsubQLc8xKee9kHePBfiCGn5OsMMip4S322dNzvP",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -novid",
 "updated": "",
@@ -11922,7 +11970,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSct6Q8yuOyyZZrizbLkww64eVBcFHuiJpoN6Npe8mx4hC",
+"code": "CSC5EzTFDAPWp8x5BQ3NqEGV6Ume7UpG6KXJMHADTeOSsc",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -12018,7 +12066,7 @@
 "Offset Y": "2",
 "Offset Z": "-2"
 },
-"code": "CSe9XmNySuTLJzB6QMkq9TSkSvpHhybV29ttmPBQwNehoM",
+"code": "CSBRBXz4CzBM6Q8raiHdeqU3scdGS8H54F4mxdVcYoekMS",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-novid -console -freq 240 -tickrate 128 -w 1024 -h 768",
 "updated": "",
@@ -12450,7 +12498,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CS4Dnfx6zdcreCprHhaAGosUrywGAuPfPF7v9wbsBwdPAe",
+"code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console +exec autoexec.cfg",
 "updated": "",
@@ -12496,10 +12544,14 @@
 "Разрешение": "1280 x 960",
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
-"Частота обновления": "240Hz"
+"Частота обновления": "240Hz",
+"FOV": "68",
+"Offset X": "2.5",
+"Offset Y": "0",
+"Offset Z": "-1.5"
 },
-"code": null,
-"vm": null,
+"code": "CSGEemBOSKvQ32L8qfO8fdGBMo5rTmbhqkARASfsCo2QVQ",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 240 -novid -tickrate 128",
 "updated": "",
 "h1": "Starry",
@@ -12524,7 +12576,7 @@
 "Offset Y": "1",
 "Offset Z": "-1"
 },
-"code": "CSvziQytzUjprHkH4eQwFO9eV8KOfKFmG5WmmQKxXdzbiA",
+"code": "CSWPGeYajpojH3bbuBd4qQzymN44JiquDNSTUZNxVvGZ2c",
 "vm": "viewmodel_fov 60; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1",
 "launch": "-freq 360 -console",
 "updated": "",
@@ -12569,11 +12621,11 @@
 "Частота обновления": "360Hz",
 "FOV": "68",
 "Offset X": "2.5",
-"Offset Y": "0",
+"Offset Y": "1",
 "Offset Z": "-1.5"
 },
-"code": "CSyUHH9Q4KT8aTJGedmsLqsrpXSCb2ROEMDFjyfwW6dz7H",
-"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
+"code": "CSDPdf3iOzoBbGvZuUMsFiVniN9p8PPkVXYbESsxjtTSoN",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 1; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -high -novid -nod3d9ex",
 "updated": "",
 "h1": "Stewie2K",
@@ -12716,7 +12768,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSkuPBT32huVamMRuTSR6JDVYunDMrVTShBZpLsnqw3EJf",
+"code": "CSwbqnLQs38P3bKYjbyCojVvOMGrD2OXmAWhtpnCvFRm8k",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-high -novid -refresh 280 +mat_queue_mode 2 -d3d9ex -allow_third_party_software",
 "updated": "",
@@ -12830,12 +12882,12 @@
 "Формат изображения": "Растянутое",
 "Частота обновления": "240Hz",
 "FOV": "68",
-"Offset X": "2.5",
-"Offset Y": "0",
+"Offset X": "1.7000000476837158",
+"Offset Y": "1",
 "Offset Z": "-1.5"
 },
-"code": "CStP3KJdXWG3qZHNkY4pOUXFnJBc3RvkoPBsLpnjLZKGhF",
-"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
+"code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 1.7; viewmodel_offset_y 1; viewmodel_offset_z -1.5",
 "launch": "-novid -freq 240 +cl_interp_ratio 2 -tickrate 128 +fps_max 999 -allow_third_party_software",
 "updated": "",
 "h1": "Swisher",
@@ -12869,7 +12921,7 @@
 },
 "synyx": {
 "params": {
-"Категория": "Без команды",
+"Команда": "LUNTIKI",
 "DPI": "800",
 "Частота мыши": "2000Hz",
 "Чувствительность мыши в игре": "1.1",
@@ -12886,7 +12938,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSnZ2BUPzC8LFXEC2xvt5RxxQnjWFxdW6GdjjSDEKnGEBb",
+"code": "CS5Ykx7bKMPSYABPowWvzicpQhGTNRfxdGF6dXsfxtqpzA",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 +fps_max 400 -allow_third_party_software -language english",
 "updated": "",
@@ -13326,10 +13378,14 @@
 "Разрешение": "1280 x 960",
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
-"Частота обновления": "360Hz"
+"Частота обновления": "360Hz",
+"FOV": "68",
+"Offset X": "2.5",
+"Offset Y": "0",
+"Offset Z": "-2"
 },
-"code": null,
-"vm": null,
+"code": "CSZJB3VUYRtkrTMCxhh5VQjbEuHHmePK7CrVAW7yuKT4PF",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -2",
 "launch": "-freq 360 -allow_third_party_software +mat_queue_mode 2 +fps_max 400",
 "updated": "",
 "h1": "tomaszin",
@@ -13572,7 +13628,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSyAqUtN69wWNvDFi89hfa9qHCnj5JURoPsvD99oC8V6wL",
+"code": "CSFscmuTV5hDEztsry8cLXjfXSBRvkpYSpTFAnYxUrz4Qh",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-allow_third_party_software",
 "updated": "",
@@ -13620,12 +13676,12 @@
 "Формат изображения": "Растянутое",
 "Частота обновления": "360Hz",
 "FOV": "68",
-"Offset X": "2.5",
-"Offset Y": "0",
-"Offset Z": "-1.5"
+"Offset X": "2",
+"Offset Y": "2",
+"Offset Z": "-1"
 },
-"code": "CS7VNwasn5x6mKqTkErzsCNmh9ULWaLzPbqCFsTTJtjhPn",
-"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
+"code": "CSuyNhYFjeRZ9iqdM9twsBQ39TN8v89x5Esrn8Nyj5Gvre",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -1",
 "launch": null,
 "updated": "",
 "h1": "ultimate",
@@ -13784,10 +13840,14 @@
 "Разрешение": "1280 x 1024",
 "Соотношение сторон": "5:4",
 "Формат изображения": "Растянутое",
-"Частота обновления": "360Hz"
+"Частота обновления": "360Hz",
+"FOV": "68",
+"Offset X": "2.5",
+"Offset Y": "0",
+"Offset Z": "-1.5"
 },
-"code": null,
-"vm": null,
+"code": "CSG8q2NUajVN6eR4LTA494HT2OSSMzjU8qCcNXsXDodJQE",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-allow_third_party_software",
 "updated": "",
 "h1": "venomzera",
@@ -13807,13 +13867,13 @@
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
 "Частота обновления": "360Hz",
-"FOV": "65",
-"Offset X": "1.7000000476837158",
+"FOV": "68",
+"Offset X": "2.5",
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSRpQcCQscB3738WkYEnnwKrb6bObWiEquvcrLbAxGCEZB",
-"vm": "viewmodel_fov 65; viewmodel_offset_x 1.7; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
+"code": "CSorOVpvYEZNt59kTszam2vaG5vMmr5e7vKNJymYpSjtxH",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -allow_third_party_software",
 "updated": "",
 "h1": "Vexite",
@@ -13928,10 +13988,14 @@
 "Разрешение": "1280 x 1024",
 "Соотношение сторон": "5:4",
 "Формат изображения": "Растянутое",
-"Частота обновления": "360Hz"
+"Частота обновления": "360Hz",
+"FOV": "68",
+"Offset X": "2.5",
+"Offset Y": "0",
+"Offset Z": "-1.5"
 },
-"code": null,
-"vm": null,
+"code": "CS9MGyanz7E5XSzmPWzPfrjRKhbb2kJ2T6Pm88XBaSnGtZ",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -refresh 360 -d3d9ex",
 "updated": "",
 "h1": "Walco",
@@ -13972,10 +14036,14 @@
 "Разрешение": "1280 x 960",
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
-"Частота обновления": "240Hz"
+"Частота обновления": "240Hz",
+"FOV": "68",
+"Offset X": "2.5",
+"Offset Y": "0",
+"Offset Z": "-1.5"
 },
-"code": null,
-"vm": null,
+"code": "CSeEorPhbPSLxrcrApwReyVK5N2KZKVzw26C32PuXb8pqj",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 240 -novid",
 "updated": "",
 "h1": "westmelon",
@@ -14126,7 +14194,7 @@
 "Offset Y": "0",
 "Offset Z": "-1.5"
 },
-"code": "CSu5Z5WisJx3QhAY6UnMPN2HpkPfLj6R7pXRqqYROAh3HB",
+"code": "CSAEKdatyxyWi78fN5TjTKEMyJ3P59VHNqrVAW7yuKT4PF",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -language english -panorama -novid +mat_queue_mode 2 +fps_max 0 +fps_max_menu 0 +clientport 27000",
 "updated": "",
@@ -14313,13 +14381,13 @@
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
 "Частота обновления": "360Hz",
-"FOV": "64",
-"Offset X": "2",
-"Offset Y": "-2",
-"Offset Z": "-1"
+"FOV": "60",
+"Offset X": "2.5",
+"Offset Y": "2",
+"Offset Z": "-2"
 },
-"code": "CSzPGkmWcMP6f6QJXv2MfiGm6WObORK4J7CdT3kH5yY7tW",
-"vm": "viewmodel_fov 64; viewmodel_offset_x 2; viewmodel_offset_y -2; viewmodel_offset_z -1",
+"code": "CSXZBBtaiHc4VJ8e7TUDW4VGii9XMNwdUTcNAqZp2e4EdR",
+"vm": "viewmodel_fov 60; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-freq 360 -console -novid",
 "updated": "",
 "h1": "xfl0ud",
@@ -14632,10 +14700,14 @@
 "Разрешение": "1280 x 960",
 "Соотношение сторон": "4:3",
 "Формат изображения": "Растянутое",
-"Частота обновления": "240Hz"
+"Частота обновления": "240Hz",
+"FOV": "68",
+"Offset X": "2.5",
+"Offset Y": "0",
+"Offset Z": "-1.5"
 },
-"code": null,
-"vm": null,
+"code": "CSRPOr45f3jxb2vdhFTuvSHJCP7LeeFdOu8RsTcXqyCjhj",
+"vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 240 -console -novid -tickrate 128",
 "updated": "",
 "h1": "z4kr",
@@ -14865,7 +14937,7 @@
 },
 "ztr": {
 "params": {
-"Команда": "FOKUS",
+"Категория": "Без команды",
 "DPI": "400",
 "Частота мыши": "1000Hz",
 "Чувствительность мыши в игре": "1.55",
