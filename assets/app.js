@@ -975,6 +975,22 @@ POSTS4.forEach(function(b){if(!PS[b.slug]){POSTS.push(b);PS[b.slug]=b}});POSTS.s
  if(k==="n_famous")return '<div class="xrows">'+F.map(pdata.__row).join("")+'</div>';
  if(k==="n_famtbl")return tbl2([L("Игрок","Player"),L("Цвет","Color"),L("Длина","Length"),L("Толщина","Thickness"),L("Разрыв","Gap"),L("Точка","Dot")],F.map(function(p){var x=last(p);return [lk(p),esc(x.color),x.size,x.thick,x.gap,x.dot?L("Да","Yes"):L("Нет","No")]}));
  return _pd(k)};for(var q in _pd)pdata[q]=_pd[q]})();
+/* ===== v41: блок «Кратко» вверху страницы игрока ===== */
+function tldrBox(nick,x,sens,dpi,res,aspect){var ru=LG()==="ru",o={nick:nick,shape:TX(x.only?"dot":"cross"),color:TX(COLN_EN[x.color]||"custom"),size:x.size,thick:x.thick,gap:x.gap},s=[];
+ if(ru)s.push("Прицел "+nick+": "+(x.only?"точка":"крест")+", цвет "+String(x.color||"свой").toLowerCase()+", длина "+x.size+", толщина "+x.thick+", разрыв "+x.gap+(x.dot&&!x.only?", с точкой в центре":"")+".");
+ else{s.push(TX("{nick}'s CS2 crosshair: {shape}, color {color}, length {size}, thickness {thick}, gap {gap}.",o));if(x.dot&&!x.only)s.push(TX("There is a dot in the center."))}
+ var r=(res||"").replace(/\s*x\s*/,"×")+(aspect?" "+aspect:""),ed=sens&&dpi?Math.round(sens*dpi):null;
+ if(sens&&dpi)s.push(ru?("Сенса "+sens+" при "+dpi+" DPI"+(ed?" (eDPI "+ed+")":"")+(r?", разрешение "+r:"")+"."):TX(ed?"Sens {sens} at {dpi} DPI (eDPI {edpi}), resolution {res}.":"Sens {sens} at {dpi} DPI, resolution {res}.",{sens:sens,dpi:dpi,edpi:ed,res:r||"—"}));
+ return '<section class="tldr" aria-label="'+esc(ru?"Кратко":TX("{nick} in short",{nick:nick}))+'"><div class="tldr-pv">'+xhSvg(x,64)+'</div><div class="tldr-b"><b class="tldr-h">'+esc(ru?"Кратко о "+nick:TX("{nick} in short",{nick:nick}))+'</b><p>'+esc(s.join(" "))+'</p>'+
+  (x.code?'<div class="tldr-c"><span>'+(ru?"Код прицела":"Код прицела")+'</span><code>'+esc(x.code)+'</code><button type="button" class="btn" data-copy="'+esc(x.code)+'">Скопировать</button></div>':'')+'</div></section>'}
+var _route41=route;route=function(){_route41();try{var h=(typeof H==="function"?H():location.hash||"").replace(/^#/,""),m=h.split("--");if(m[0]!=="p"||!m[1])return;var app=document.getElementById("app");if(!app||app.querySelector(".tldr"))return;
+ var p=PB[m[1]],box;
+ if(p){var hero=app.querySelector(".hero2");if(!hero)return;var asp=String(p.aspect||"").replace("stretched","растянутое").replace("black bars","чёрные полосы");box=tldrBox(p.nick,last(p),p.sens,p.dpi,p.res,LG()==="ru"?asp:p.aspect);hero.insertAdjacentHTML("afterend",box)}
+ else{var c=typeof CSC!=="undefined"&&CSC[m[1]];if(!c||!c.code)return;var x=cscX(c.code);if(!x)return;var P=c.params||{},f=P["Формат изображения"]||"",ru=LG()==="ru";
+  var asp=(P["Соотношение сторон"]||"")+(/Растян/.test(f)?(ru?" растянутое":" stretched"):/Черн|Чёрн/.test(f)?(ru?" чёрные полосы":" black bars"):"");
+  var h1=app.querySelector("h1"),nick=(h1&&h1.textContent||m[1]).trim(),set=app.querySelector(".lt-set");if(!set)return;
+  box=tldrBox(nick,x,+(P["Чувствительность мыши в игре"]||0)||null,+(P["DPI"]||0)||null,P["Разрешение"]||"",asp.trim());set.insertAdjacentHTML("beforebegin",box)}
+ if(typeof fixLinks==="function")fixLinks(app)}catch(e){}};
 
 var LN={ru:"Русский",en:"English",pt:"Português",es:"Español",de:"Deutsch",pl:"Polski",tr:"Türkçe",fr:"Français",uk:"Українська",zh:"中文"};
 function langBar(){var s=window.__STATIC;if(!s||!s.langs||s.langs.length<2)return;var path=location.pathname.replace(/^\/[a-z]{2}\//,"/");
