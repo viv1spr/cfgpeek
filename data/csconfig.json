@@ -15,6 +15,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-S7Ox7-cAiiS-wVkcL-h8JYj-7uDmQ",
 "vm": null,
 "launch": "-tickrate 128 -novid +fps_max 0 +mat_queue_mode 2 r_dynamic 0 -untrusted -allow_third_party_software -w 1920 -h 1080 +cl_showloadout 1",
 "updated": "",
@@ -41,6 +42,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -63,6 +65,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-B85oV-D49tc-EGdJw-Qw92n-jFFFN",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -85,6 +88,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-2PitE-NzjGM-j4CPR-RTYYo-WD3tJ",
 "vm": null,
 "launch": "-freq 360",
 "updated": "",
@@ -107,6 +111,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-UuyVa-7jsZz-FxdSu-VeqGZ-B36dK",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -133,6 +138,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-high -novid -refresh 360 +mat_queue_mode 2 -d3d9ex -allow_third_party_software",
 "updated": "",
@@ -155,6 +161,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-LzVK2-GHhNY-SEY6Y-Yt43w-SAZML",
 "vm": null,
 "launch": "-freq 240 -noaafonts -novid -high -console -nojoy -d3d9ex +mat_queue_mode 2 +mat_vignette_enable 0 -allow_third_party_software -tickrate 128",
 "updated": "",
@@ -177,6 +184,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-9PfaH-ttNkY-OrZLb-T5zdw-LLeFO",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -199,6 +207,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-w3Hmz-epASh-Vd4oK-OM6QV-uNhWA",
 "vm": null,
 "launch": "-novid -tickrate 128 -console -refresh 240",
 "updated": "",
@@ -225,6 +234,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS6FKoxAumjNn9JAeEGENwoV5jSfvjsS6AMRmdVNPyBHmV",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -high -allow_third_party_software",
 "updated": "",
@@ -247,6 +257,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-KNvwO-4A7ws-BZWmZ-ssuA8-2dKTK",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -273,6 +284,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSRvj44uKMck4wHkBcyOix9m9GqvstE2WBkYwxKcDhXwGF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -299,6 +311,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSDcomrJBKpqwRGP3676xoNKTGhHdCOaZ6xY5v5wUQHzyD",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console",
 "updated": "",
@@ -321,6 +334,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-cBnQj-KhA2J-LhkNC-6A6Dx-8Er7C",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -347,6 +361,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSzOpAncxhR7LGNnyKpJZSQvw4qOqbPhbTfttbZ73CFNqF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "+rate 786432 -novid +fps_max 0 +cl_interp_ratio 1",
 "updated": "",
@@ -373,6 +388,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSBvej4FMRW8OKjGQDqSaFYPxuEU7mx87rmmH9fLocWN3Z",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-nojoy -allow_third_party_software",
 "updated": "",
@@ -395,6 +411,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-Sk6Zc-PYm9m-7778q-HEX9a-HidBN",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -421,6 +438,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSGpJr6VhWmj3mUVsxEP8zJb9ffpxE8p5UzO6eqitaNsbW",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-novid +rate 786432 +cl_interp_ratio 2 +mat_queue_mode 2 +fps_max 0 +cl_interp 0.1",
 "updated": "",
@@ -447,6 +465,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CScu73cmQpB4M7QvWEqehKW7pSwiYWo6j6DsxfzhjvcwDR",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 +cl_interp 1 +cl_interp_ratio 2 +fps_max 0 -rate 786432 -allow_third_party_software",
 "updated": "",
@@ -469,6 +488,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-zVW3L-i3uwx-TvBqz-qch8e-SLLTK",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -495,6 +515,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSddcCOPw3N3B3nnDP7uCT34BHDSScur9n2cFdMUf5ZrKZ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "+cl_showfps 1 -novid -console -language english -high -freq 360",
 "updated": "",
@@ -517,6 +538,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-aVvHr-PT5sQ-ptzN8-OEcw8-vnPJM",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -543,6 +565,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "+fps_max 0 -nojoy -novid -freq 360 -allow_third_party_software",
 "updated": "",
@@ -565,6 +588,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-9NpJk-4ew7P-uQ9DU-54hY9-PafiK",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -591,6 +615,7 @@
 "Offset Z": "-2"
 },
 "code": "CSLC2GGwsjZOZFWe6UGbx6PDQpACsuk2bpErqvvF7eQNjc",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-console -refresh 360",
 "updated": "",
@@ -613,6 +638,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-mw7Mq-5QZfQ-Bj8m7-LHMTr-cVGOP",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -635,6 +661,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-ZrAjp-hu46n-vnB7F-oHfJB-U3SKF",
 "vm": null,
 "launch": "-freq 360 -console -novid -no-browser -nojoy -high +fps_max 500",
 "updated": "",
@@ -661,6 +688,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS9Y38cUqhi264tZouPrux5evLAossst59fSt3u4dePunP",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-novid",
 "updated": "",
@@ -687,6 +715,7 @@
 "Offset Z": "-2"
 },
 "code": "CSyjmqJxR5MfNk9hFADijndWZm3NK23PyCEoOwXvA8ABfK",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-console",
 "updated": "",
@@ -713,6 +742,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -735,6 +765,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-shcsZ-7CTNX-aCLmv-HtoyC-5BZ2Q",
 "vm": null,
 "launch": "-freq 240 -tickrate 128 -novid -nojoy",
 "updated": "",
@@ -761,6 +792,7 @@
 "Offset Z": "-2"
 },
 "code": "CSVmhJwsT4345FBGizfpPzjWTE8FHXXws7CA5La7ZZaDMU",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-high -freq 360 -refresh 360 -console",
 "updated": "",
@@ -783,6 +815,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-jkSan-MGCz8-vZ9mB-vJxA3-Yq8rN",
 "vm": null,
 "launch": "-console",
 "updated": "",
@@ -809,6 +842,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSu3w8o6rqjkEYc6rLoOOb46MJaCqjVWvVaOS3sMcwOAYF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -novid -allow_third_party_software -language english",
 "updated": "",
@@ -831,6 +865,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-fkWWk-898XV-GPF8k-3mdAi-vA57M",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -857,6 +892,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSepe68Cx8LHZFFYO2ZMaKRkqwmCT25UCO7a27qXqyCjhj",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -883,6 +919,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSa2fs6qiynurx8caOOO68rwvsLqtn9aqLx9m39CTeOSsc",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -905,6 +942,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-CouBx-BEqfd-aDcoP-W85j3-T6sdA",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -927,6 +965,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-XpDdk-G9oe6-HsTpt-DHTjp-ojbcP",
 "vm": null,
 "launch": "-freq 360 -console -d3d9ex +mat_queue_mode 2 -allow_third_party_software",
 "updated": "",
@@ -953,6 +992,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "+fps_max 400 -freq 360 -console -novid -rate 786432 +cl_interp_ratio 1",
 "updated": "",
@@ -975,6 +1015,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-ENOYu-YbOaR-iLVc4-TaCWD-NkUCP",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -1001,6 +1042,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSNswXZ5MjnZyZs22xfT9JG5yOw8nU7zFfeUsJOzKrZDzi",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y -2; viewmodel_offset_z -1.5",
 "launch": "+cl_interp_ratio 1 -rate 786432 -freq 360",
 "updated": "",
@@ -1027,6 +1069,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSJ2fbnqQyssVmZCfbNDnVLPqZzPCYL3UVh8ZHVZy3pivQ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y -2; viewmodel_offset_z -1.5",
 "launch": "-novid -nojoy -freq 360",
 "updated": "",
@@ -1053,6 +1096,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSzKVddDsLnTGwtJzjJa9VrbookUo7KayT6Ecv2mCu8mdP",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -1079,6 +1123,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSHozdN9OnFS8wkaRREMio2mqFLsXM6tDrx8Rz6KGHvirA",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -refresh 240 +fps_max 400 -tickrate 128",
 "updated": "",
@@ -1101,6 +1146,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-H7b8f-qmbSz-Wvej5-A8acM-24dhQ",
 "vm": null,
 "launch": "+mat_queue_mode 2 -refresh 360 -console +zoom_sensitivity_ratio_mouse 1 -allow_third_party_software",
 "updated": "",
@@ -1123,6 +1169,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-ZkyE5-yRcwX-pYvho-C3pX9-dG4UO",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -1145,6 +1192,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-QodaL-Sn7QR-T7z58-CuJAf-LwAkE",
 "vm": null,
 "launch": "-novid -refresh 240 -freq 240 -high -tickrate 128 -d3d9ex +fps_max 400 +cl_forcepreload 1",
 "updated": "",
@@ -1167,6 +1215,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-xEVrx-bYuDE-xkOph-J8ufp-zVx9H",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -1189,6 +1238,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-vjytf-3z674-WdrSJ-XZcYW-ByUrC",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -1215,6 +1265,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CShRKw4iuRavYQumGNHdDN7dsnFhRoENMYG6L4bkXrwZCW",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-novid +fps_max 300",
 "updated": "",
@@ -1241,6 +1292,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSG9Kvpf3Ft7xPNfE6QA8Tyt8fFjfpdZ7JoivzS2Duqp2b",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -1267,6 +1319,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSApLbLz8Z6QHvwZLasSQfPyrBYTPTBtv3ZD6Koqp8XzoL",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-allow_third_party_software",
 "updated": "",
@@ -1289,6 +1342,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-yUZ7S-dTy6P-zvGiR-Cek5i-3kYbD",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -1311,6 +1365,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-9O9uL-sdf43-SoeKS-at8Vr-jZxTC",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -1333,6 +1388,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-ZmMNA-qvD5s-feVpT-33Shn-hHmDA",
 "vm": null,
 "launch": "-console +rate 786432 -w 1024 +cl_interp_ratio 1 +cl_interp 0 +fps_max 999",
 "updated": "",
@@ -1359,6 +1415,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSNPRU57bvYRiQjtazKWibCC2qjwXfxEUvM3r6d4eWmv9A",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "+rate 786432 -novid -high +cl_interp_ratio 1 +cl_interp 0 +fps_max 999",
 "updated": "",
@@ -1385,6 +1442,7 @@
 "Offset Z": "-2"
 },
 "code": "CSfCzBXtiDAL65ZZWU5KE6BvLJ2BvFXzFeQM9iNqk3SMjc",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y -2; viewmodel_offset_z -2",
 "launch": "-console -allow_third_party_software +exec autoexec.cfg",
 "updated": "",
@@ -1411,6 +1469,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS6SR9528uUz8v9w7OaDGnNkyzb6wM65J4MDeWzFfSjdrf",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -novid -console +cl_forcepreload 1 +rate 786432 +mat_queue_mode 2 +cl_interp 0",
 "updated": "",
@@ -1437,6 +1496,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CScztzKskMZQRmSPAN6NWfQSmVjEhdVNUaLGM8A9kLptja",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -1459,6 +1519,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-K8qxE-zrGaH-pYCnS-2oYTv-YPD3J",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -1481,6 +1542,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-NHaye-buMrG-eh2XS-EGaRV-WzSyL",
 "vm": null,
 "launch": "+fps_max 999 -allow_third_party_software",
 "updated": "",
@@ -1507,6 +1569,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -1529,6 +1592,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-dkfKY-NQvA4-BWjpV-sGzWW-U9z6A",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -1555,6 +1619,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS263KXGKDQJUCHNLnQmFR5eLWGS4uBQs8VRdLh7ZGpaGn",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -1577,6 +1642,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-Wb3cf-6jki3-wEWQ3-2M73C-oCyXD",
 "vm": null,
 "launch": "-novid -freq 240 +fps_max 0 -tickrate 128 -nojoy -allow_third_party_software",
 "updated": "",
@@ -1599,6 +1665,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-JVJkL-A6apj-oGSPD-cOho7-Thj5P",
 "vm": null,
 "launch": "-freq 360",
 "updated": "",
@@ -1621,6 +1688,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -1643,6 +1711,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-XzKh8-TA4DZ-5GOMr-oY9eM-cjUKF",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -1669,6 +1738,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSRPOr45f3jxb2vdhFTuvSHJCP7LeeFdOu8RsTcXqyCjhj",
+"old": null,
 "vm": "viewmodel_fov 63; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -1691,6 +1761,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-SxjWj-87hKB-YHydA-yjHeX-G847M",
 "vm": null,
 "launch": "-refresh 360 -high +cl_interp_ratio 1",
 "updated": "",
@@ -1717,6 +1788,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSSdpWBCAcoWArEPKcAPUUXonQfO2xBC4WZ3DJaAynd4Jc",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -freq 360",
 "updated": "",
@@ -1739,6 +1811,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-4SLJw-7cCGE-5SLmH-KuVuY-97DRE",
 "vm": null,
 "launch": "-console +fps_max 999 -nojoy -freq 360 -nod3d9ex",
 "updated": "",
@@ -1761,6 +1834,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-X8BDZ-RoGUk-eWdLC-2Nm2b-qhuCQ",
 "vm": null,
 "launch": "-novid -nojoy -tickrate 128 -freq 360 +cl_threaded_bone_setup 1 +mat_queue_mode 2 -allow_third_party_software",
 "updated": "",
@@ -1783,6 +1857,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-Yc9eU-TShe3-YNZEQ-8GGep-uzOtQ",
 "vm": null,
 "launch": "-noreflex -allow_third_party_software",
 "updated": "",
@@ -1805,6 +1880,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-aOPt5-uTfTm-anO6A-v4E7j-WphrM",
 "vm": null,
 "launch": "-high",
 "updated": "",
@@ -1831,6 +1907,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -1857,6 +1934,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSaHiNXGZHKqRC9a7czcUHsRL3Vvb6oeBjiZMrtZSUF5WK",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -freq 360 -high",
 "updated": "",
@@ -1879,6 +1957,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-sCYiT-Heks9-NxLwU-AnEb5-6NZfE",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -1901,6 +1980,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-3ZkVZ-TKBxe-Zhs8C-m2Cy7-b2D7K",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -1923,6 +2003,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-e5XXG-ijreE-QeRG9-7um3W-X3nQD",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -1949,6 +2030,7 @@
 "Offset Z": "-1.5"
 },
 "code": null,
+"old": "CSGO-8wkeT-zsQqu-veJ2q-Db2Dx-NxZkF",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-refresh 360 -allow_third_party_softwares",
 "updated": "",
@@ -1971,6 +2053,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-MzuxC-7h6af-5qBHh-Vdvfw-MH8nM",
 "vm": null,
 "launch": "-high -novid -refresh 360 +mat_queue_mode 2 -d3d9ex +cl_interp_ratio 1",
 "updated": "",
@@ -1993,6 +2076,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-sK4tv-zHKh3-4o3Ef-nC7NK-mOJvM",
 "vm": null,
 "launch": "-novid -high -d3d9ex -nojoy +clientport 27007 -allow_third_party_software",
 "updated": "",
@@ -2019,6 +2103,7 @@
 "Offset Z": "-1"
 },
 "code": "CSOe3b99kdHzTfusQ35TR7vdXKoH6HUFuvWxYMZXshvmPG",
+"old": null,
 "vm": "viewmodel_fov 63; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1",
 "launch": "-freq 360 -high -console -nojoy",
 "updated": "",
@@ -2045,6 +2130,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSAh2NEJJwAwyPcxsHyixc7FB7YtktaHqUGpv75NDjhRfJ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 1; viewmodel_offset_z -1.5",
 "launch": "-console  -freq 240 +fps_max 400 +fps_max_menu 400 +mat_queue_mode 2",
 "updated": "",
@@ -2071,6 +2157,7 @@
 "Offset Z": "-2"
 },
 "code": "CSQCG4oTspsAmdr7rf5QbUufsoWjfpdZ7JoivzS2Duqp2b",
+"old": null,
 "vm": "viewmodel_fov 65; viewmodel_offset_x -0.5; viewmodel_offset_y 1; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -2097,6 +2184,7 @@
 "Offset Z": "-2"
 },
 "code": "CSmKsZAKwa3vtbM7sMKkF7u7JLcmUc2SaT7XGjvpZRxEhF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x -0.5; viewmodel_offset_y 1; viewmodel_offset_z -2",
 "launch": "-novid -language english +cl_interp_ratio 1 -console",
 "updated": "",
@@ -2119,6 +2207,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-iG4cq-YvvTw-EwpE9-pqaZa-FCPcF",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -2145,6 +2234,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSkv9QFT4BttCxK2GV4feVsDvBsAAEmjAQ8KiCaT4PXFac",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -2171,6 +2261,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSYAb4WBr86i7GdhsRRcvHRFqD5MENHWqNLXeU29nPXFZB",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-noreflex -allow_third_party_software",
 "updated": "",
@@ -2193,6 +2284,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-d2rH4-9YcYi-Sic6Y-3vq5j-FksRP",
 "vm": null,
 "launch": "-console -novid",
 "updated": "",
@@ -2219,6 +2311,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSqNZCFK4fmrXH4AB9pHCcYZk8hPoL7vzOqWYPfwA8ABfK",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-novid -freq 360 -high",
 "updated": "",
@@ -2241,6 +2334,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-6uSkw-ZhrBc-aFhCd-ADpFY-YcOUD",
 "vm": null,
 "launch": "-w 1280 -h 960 -refresh 360 -freq 360 -high -d3d9ex",
 "updated": "",
@@ -2267,6 +2361,7 @@
 "Offset Z": "-2"
 },
 "code": "CSv9wsb9tDP26BDNi6zDaaLW3GqUXsUaqbQh9zAHH7PxLV",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 1; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -2293,6 +2388,7 @@
 "Offset Z": "-1"
 },
 "code": "CSVJwWES9WGLPHOjXLOUGtG4kFZtr5G4yMGuxBEdLfQbqE",
+"old": null,
 "vm": "viewmodel_fov 65; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1",
 "launch": "-novid -console -d3d9ex",
 "updated": "",
@@ -2319,6 +2415,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSoS2yrC6UE4Dp9imzb87i6XLBQVXk6eBTB6BJfmGBjwAc",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -2345,6 +2442,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSWP2PBwOoFExCviG8ddQum4RSQG6zjZyUOQ7idmH36xVO",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -high +mat_queue_mode 2 -freq 360 -refresh 360 +cl_interp_ratio 1 -alloy_third_party_software",
 "updated": "",
@@ -2367,6 +2465,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -2389,6 +2488,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-YV8Hp-TNPmW-PTVqM-hUkxd-4MDAA",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -2411,6 +2511,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-RrmXF-7Wpur-koAsF-ES4d8-QJJvM",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -2437,6 +2538,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -2459,6 +2561,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -2481,6 +2584,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-VzaMW-kXiPG-vdUcH-LMEhj-cq36A",
 "vm": null,
 "launch": "-language english -refresh 360 +fps_max 0 +cl_interp_ratio 1 -novid -console +mat_queue_mode 2",
 "updated": "",
@@ -2503,6 +2607,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-Wpozb-sV8ou-Wb6CU-zMi2m-NWeuB",
 "vm": null,
 "launch": "-freq 240 -allow_third_party_software",
 "updated": "",
@@ -2525,6 +2630,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-nLK8p-o2x8z-j5uZv-OkUUO-F99zP",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -2547,6 +2653,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-z8zRU-pE5yZ-btFFN-Cu848-9wwPB",
 "vm": null,
 "launch": "-freq 360 -console",
 "updated": "",
@@ -2573,6 +2680,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSxuPTuPnfh252Ps7dJ6KCsmFZqGX9nQz9n7ptMuZLrsXG",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console +cl_interp_ratio 0 +cl_interp 1",
 "updated": "",
@@ -2599,6 +2707,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSvYqzYbY2qF2Oyow8X4Xf2t2ZwuVQcCn5WDGiXJaXAmJd",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-allow_third_party_software",
 "updated": "",
@@ -2621,6 +2730,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-FxcTr-FjMB3-j88yR-xtXNF-RHL9P",
 "vm": null,
 "launch": "+cl_interp 0 +cl_interp_ratio 1 +cl_color 1 +cl_updaterate 128 +cl_cmdrate 128 -tickrate 128 -novid +fps_max 0 -interactivevaste -freq 240 -d3d9ex",
 "updated": "",
@@ -2643,6 +2753,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-VFcxK-zu6s8-Oj4oS-6WkpN-XKk9Q",
 "vm": null,
 "launch": "-freq 240 -console -tickrate 128 -novid -rate 786432 +cl_interp_ratio 1 -allow_third_party_software",
 "updated": "",
@@ -2665,6 +2776,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-mfYM8-TwHrw-Nbtf3-y3RJq-MyedJ",
 "vm": null,
 "launch": "-trusted -allow_third_party_software +mat_queue_mode 2 -freq 240",
 "updated": "",
@@ -2691,6 +2803,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSzHcyfGcCx2WPTNPiOEf2sPBu2wXfxEUvM3r6d4eWmv9A",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -2717,6 +2830,7 @@
 "Offset Z": "-2"
 },
 "code": "CSAEyoPCFv2KC6cLYDQ4Jp4iA8GxX3VwWCf2sieBOAkVWM",
+"old": null,
 "vm": "viewmodel_fov 65; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-nojoy -console -freq 360",
 "updated": "",
@@ -2739,6 +2853,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-XFpGp-NfsRL-LRHtd-3WTmE-z2urD",
 "vm": null,
 "launch": "-freq 360",
 "updated": "",
@@ -2765,6 +2880,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSdsRHm2zoU5JDFt6LcPkyH7iyMxsqnSEqO9fe8BjdxcuU",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-refresh 240 +cl_interp_ratio 1 -novid -console",
 "updated": "",
@@ -2791,6 +2907,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSM9yeif5somwBWXz5xPknj5SjSSH6vKEODqo6d4eWmv9A",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console -language english -rate 786432 -allow_third_party_software +clientport 2",
 "updated": "",
@@ -2817,6 +2934,7 @@
 "Offset Z": "-2"
 },
 "code": "CSkhpJbixS9mT59iPJSKORGPdww5xUZ9A84vPhhOykUYtY",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 1; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -2839,6 +2957,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-zeV93-DcM2t-ScwPd-BJj86-MdJaA",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -2861,6 +2980,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -2883,6 +3003,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-ayqPT-mTaqb-O4zC3-k6RWW-NoRBD",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -2905,6 +3026,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-s5Qbj-nvF89-cJjDd-mRdSG-5Yt4N",
 "vm": null,
 "launch": "-console -freq 240 -novid -tickrate 128 -allow_third_party_software +fps_max 0",
 "updated": "",
@@ -2931,6 +3053,7 @@
 "Offset Z": "-2"
 },
 "code": "CSFsvdH2MVSA7MRkTyJWhjfqiN6qz2Nvr2SPxvsFUVHEWN",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -2957,6 +3080,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -novid -freq 360 -w 1280 -h 960 +clientport 27022",
 "updated": "",
@@ -2979,6 +3103,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-rOxZy-dmxU2-JsQuQ-rddXo-3kYbD",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -3005,6 +3130,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS48ZhxnAPHbHauwPwSAn2dsiF8edwqrNO7hNWBwv9wHtZ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -3027,6 +3153,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-DOAf5-R4Lt3-ssUR4-F9whb-PhMwF",
 "vm": null,
 "launch": "-refresh 360 -nod3d9ex -novid -nojoy",
 "updated": "",
@@ -3053,6 +3180,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSiqdDO8CtBORNwHNSpDNnXjfGMCvefRVpuAjSHCOCrWhE",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-high -refresh 240 +mat_disable_fancy_blending +exec fps",
 "updated": "",
@@ -3075,6 +3203,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-6EGuC-dMfXk-EAFsb-xUeCk-fBkvN",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -3097,6 +3226,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-3xaWj-tGVcK-xcKrn-dKceQ-wwNQC",
 "vm": null,
 "launch": "-freq 360 -console",
 "updated": "",
@@ -3119,6 +3249,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-HkB2i-ZJdUT-2CuTt-NURuK-ZYMbM",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -3141,6 +3272,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-ajkcE-XMPsm-ApvkT-bMSTv-QozDK",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -3167,6 +3299,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSdpH9aUv4mNAWc2hfAOdTrJ8J6H6HUFuvWxYMZXshvmPG",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console +mat_queue_mode 2",
 "updated": "",
@@ -3189,6 +3322,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-UzzyJ-UNanD-8uMHj-wNfAs-w46dK",
 "vm": null,
 "launch": "-freq 360",
 "updated": "",
@@ -3211,6 +3345,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-eE8T6-ZNAnf-efyYd-dBs4L-eaiGH",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -3237,6 +3372,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSbqDXYm7OzFscn857vaT8FbU2kZBFFG8yzkVnd7yw3TPH",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -3259,6 +3395,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -3285,6 +3422,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSZzSppwibRHGGY5VUMtQ2UhXzX7Wxqe6jDKRZzEYncaNP",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-allow_third_party_software -novid -freq 360",
 "updated": "",
@@ -3311,6 +3449,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSwYWwBFpxvjhPO6mbPfLmj3C2hYBJ3DUYjodRntmZLicT",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console",
 "updated": "",
@@ -3333,6 +3472,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-6tdBs-jpO7k-cFYff-pkfk5-jJCEB",
 "vm": null,
 "launch": "-console -freq 240 -tickrate 128 +rate 786432 +cl_interp_ratio 1 +fps_max 0 +cl_updaterate 128 +cl_cmdrate 128 +cl_interp 0",
 "updated": "",
@@ -3355,6 +3495,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-WvQY4-628JE-LZG9R-6sq8G-HzQRO",
 "vm": null,
 "launch": "-freq 360 +cl_threaded_bone_setup 1",
 "updated": "",
@@ -3381,6 +3522,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSfyrBwHiKFUfGOiEvSeuT8Vtf42J4e7TsB8mRc5QhC3ze",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "+fps_max 400 -freq 360 -console -rate 786432 +cl_interp_ratio 1",
 "updated": "",
@@ -3407,6 +3549,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS3cPwdfzMpM4jOpFrRvbxKZ8xFC6xca3JoEjDmhknzxYC",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 240 -novid -nojoy -tickrate 128",
 "updated": "",
@@ -3429,6 +3572,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-Qfyxt-GC7mR-YXOZC-8Kewr-UupcG",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -3455,6 +3599,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSJ3jC24NXUH6OOZMvHKoNvMNWNuD8UnZQ962qyCkrKxOK",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-maxplayers_override 64 -freq 360 -console",
 "updated": "",
@@ -3477,6 +3622,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-VxFE7-k2coD-skW4o-GLhM7-WsdqA",
 "vm": null,
 "launch": "-console -refresh 360 +rate 786432 -language en",
 "updated": "",
@@ -3503,6 +3649,7 @@
 "Offset Z": "-1"
 },
 "code": "CSHrfYQqns8zPwFnahNPSVcCkOdNX73BybwHMMRPVK6DJf",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 1; viewmodel_offset_y 2; viewmodel_offset_z -1",
 "launch": "-novid -freq 360 +mat_queue_mode 2 -nojoy +rate 128000 -high",
 "updated": "",
@@ -3525,6 +3672,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-5bUCK-Nvfe6-65ff9-R4ZEU-Nr3xK",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -3551,6 +3699,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSvfsMCShd5uL4nTGYcUtuSqy4PJRHmCU6UoT9q5FK6DHE",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -3573,6 +3722,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-P6yv3-cBoSD-ewaOu-aePLP-3d2pH",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -3599,6 +3749,7 @@
 "Offset Z": "-2"
 },
 "code": "CSMWVe7WyWtGUe4Xoep8ppvvXANPjkEQS4u4LfWeNuBEPJ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 1; viewmodel_offset_z -2",
 "launch": "-freq 360 -console -full",
 "updated": "",
@@ -3625,6 +3776,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSxEj67ffVXiLqGPh3TeT4pHXy53MqVy54b6kMkE9OAQRA",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console",
 "updated": "",
@@ -3647,6 +3799,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-uqnMx-bJKRL-bOpDJ-qerFN-YrjPK",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -3669,6 +3822,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-5bdTV-mwnSe-PsphJ-6ZN9F-fPvOH",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -3695,6 +3849,7 @@
 "Offset Z": "-1"
 },
 "code": "CSXit9B2wrwbuK3uFLPvtfBiUnd3Pb7H7DiQeHMcCqBvuT",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1",
 "launch": null,
 "updated": "",
@@ -3721,6 +3876,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSE83y3sXYeOsFBZrHskPX8Q4svvSLEa43Kn2cRQOAh3HB",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y -2; viewmodel_offset_z -1.5",
 "launch": "-console",
 "updated": "",
@@ -3747,6 +3903,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSjmmomRSC6HQ9EzG59YKCxjufqf8zuGB388EtpnNRxyZd",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -freq 360 +exec autoexec.cfg -allow_third_party_software",
 "updated": "",
@@ -3773,6 +3930,7 @@
 "Offset Z": "-1.5"
 },
 "code": null,
+"old": "CSGO-UdTnB-GcS3W-kSL76-FShyC-vZNDR",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -high -d3d9ex -freq 360",
 "updated": "",
@@ -3795,6 +3953,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": "-noforcemaccel -noforcemparms -console -freq240 -tickrate 128 -novid",
 "updated": "",
@@ -3821,6 +3980,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSd6VanDMiehBLK7KMH3fOxo7V3snLCi3BPyGcjeMPoUBa",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-novid -tickrate 128 -high",
 "updated": "",
@@ -3843,6 +4003,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-ED2EU-r8mxx-Y9Lvr-sMJcL-QsybE",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -3865,6 +4026,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-HW7vD-e8hpa-KpqVW-bGcaX-ZHZML",
 "vm": null,
 "launch": "rate 786432 -nod3d9ex1 -allow_third_party_software -noforcemaccel -usenoforcedmparms -freq 240 -language english -novid -tickrate 128 +clientport 27015",
 "updated": "",
@@ -3891,6 +4053,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS5OysMDrtYz937TJvfrqKe9SvauX5F9HYMCcLUj6jjMYk",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5;",
 "launch": null,
 "updated": "",
@@ -3917,6 +4080,7 @@
 "Offset Z": "-1"
 },
 "code": "CSjpno8xUt2qzoYxBf35qHrnKCKR9RZjVM7hrkfRvDHHih",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1",
 "launch": "-freq 360",
 "updated": "",
@@ -3943,6 +4107,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSr7iWfnsDYJpFY4i6MPUXnHnjLf59p2XYffChWhi5Gvre",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console -rate 786432 -d3d9ex +cl_interp_ratio 1 +mat_queue_mode 2 +fps_max 300",
 "updated": "",
@@ -3965,6 +4130,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-kq3XB-Td2vr-mzi7a-3z9uy-f8KvM",
 "vm": null,
 "launch": "-allow_third_party_software +cl_forcepreload 1 +exec autoexec -trusted",
 "updated": "",
@@ -3991,6 +4157,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSZYJkBeDWZnTAYuic5WRGxArNQsA44tkbwDWbeiLZKGhF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -novid -console",
 "updated": "",
@@ -4013,6 +4180,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-4hzuL-V3yzB-SPswa-ZyvMu-EotiB",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -4035,6 +4203,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-Ur9zM-hGs8N-h2Xaw-8Z54O-ey3JE",
 "vm": null,
 "launch": "-freq 360 -refresh 360 -console -high",
 "updated": "",
@@ -4061,6 +4230,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console -allow_third_party_software",
 "updated": "",
@@ -4083,6 +4253,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-6B6EF-qROBa-3Kqrw-GPV6P-3hbcP",
 "vm": null,
 "launch": "-freq 360 -d3d9ex -novid -console",
 "updated": "",
@@ -4109,6 +4280,7 @@
 "Offset Z": "-2"
 },
 "code": "CSNwnFVVRJS6ELiuXro3UkaHapcCniCDV6sQJ72jcAh3Jc",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -4131,6 +4303,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-A5mU2-uLzCJ-na8n9-U3ava-oM88F",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -4157,6 +4330,7 @@
 "Offset Z": "-2"
 },
 "code": "CSCpZNidWD3CCBQkmo9zTqAvxAiPWtfvE7tuz8rbO6dkzf",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -4179,6 +4353,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-vrqyi-OfMVY-iHKU3-hfLPu-CnpJN",
 "vm": null,
 "launch": "-novid -freq 360 +cl_interp_ratio 1 +fps_max 999 +r_dynamic 0 -allow_third_party_software",
 "updated": "",
@@ -4201,6 +4376,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-JVAih-XBhFk-JUF2z-ktav7-rmEVF",
 "vm": null,
 "launch": "-novid -console -refresh 240 -high",
 "updated": "",
@@ -4223,6 +4399,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-HoL3h-3Y9GR-TR5Wh-rPyj2-dMh8E",
 "vm": null,
 "launch": "-freq 240 -console -novid -tickrate 128 +clientport 27037 -nojoy -highpriority -processheap -allow_third_party_software",
 "updated": "",
@@ -4245,6 +4422,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-2bCeM-fqpq3-iwrYv-7fEAh-5i3cQ",
 "vm": null,
 "launch": "-freq 360 cl_forcepreload 1 -high +fps_max 500 +cl_interp_ratio 1",
 "updated": "",
@@ -4267,6 +4445,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-2WSyf-sEtt9-PdJxe-53K8j-6KchQ",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -4293,6 +4472,7 @@
 "Offset Z": "-2"
 },
 "code": "CSriZOmRxzrAZr7DBHT49C3AjfqhRYvUFUBhsuFeK3RtnP",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "+cl_interp 0 +cl_interp_ratio 1 +rate 786432 +fps_max 0",
 "updated": "",
@@ -4319,6 +4499,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -4341,6 +4522,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-LHmss-UNNpN-BVzej-8doYP-aXGiJ",
 "vm": null,
 "launch": "-freq 360 +exec autoexec -noipx -nojoy -language english -noforcemaccel -noforcemspd -noforcemparms",
 "updated": "",
@@ -4367,6 +4549,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSdZFWJyPdozUcvJeHQMPqVQUdq9Q3bOuoCYHWowjtTSoN",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -4393,6 +4576,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSQUbGHvkS2F7B9Oi2QR5weeeksWSktNv7OLQJQTi7QQHj",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -4419,6 +4603,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -4445,6 +4630,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSUxjvBKxbaTKG5sfdufqzDvzeAiaTuveQmT6XFOvWmvAc",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -4467,6 +4653,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-aPZMm-eKxu4-sR6mL-NnB6n-tfvvE",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -4493,6 +4680,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSaAsoy9DT4B5riyhSW3nbE7EfjF5ib5psc4LDd7byXdxJ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 +rate 786432 +fps_max 500",
 "updated": "",
@@ -4515,6 +4703,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-3wmEi-VvpTE-jFd2H-kKEjn-RfK5O",
 "vm": null,
 "launch": "-w 1440 -h 1080 -freq 360 -language english -d3d9ex",
 "updated": "",
@@ -4537,6 +4726,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-qGM7Y-OLbBW-dKrfj-S9LJ4-WXvaL",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -4559,6 +4749,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-65rZw-aY6A7-5td3h-G2RS9-m2ERE",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -4581,6 +4772,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-nW5Aw-m2xvj-4VQOx-sH4Lo-mNuFF",
 "vm": null,
 "launch": "-freq 360 -console -allow_third_party_software",
 "updated": "",
@@ -4607,6 +4799,7 @@
 "Offset Z": "-2"
 },
 "code": "CSELfbUKmajpWzjWOcRpvQoi5iEDppCCwEkHpLsnqw3EJf",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 0.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-console -freq 240 -tickrate 128",
 "updated": "",
@@ -4629,6 +4822,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-ZrLWu-admt5-iCUvr-hYcud-KMobN",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -4655,6 +4849,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSzxquakpdqSZUYCie2pBRDFF5wwkLGvE4QOkRR2EmDrNO",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -4681,6 +4876,7 @@
 "Offset Z": "-1"
 },
 "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -1",
 "launch": "-nojoy -high +cl_threaded_bone_setup 1 -allow_third_party_software",
 "updated": "",
@@ -4703,6 +4899,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-fWfZr-5Vasz-Kfqqy-cBBjs-kBYXC",
 "vm": null,
 "launch": "-freq 240 -high -tickrate 128 -console -novid",
 "updated": "",
@@ -4729,6 +4926,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSL7fLENruzEhC7iGiTfnW32AW9SRqNNm8xwPNzidoekMS",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5;",
 "launch": "-language english +cl_interp_ratio 1 +rate 786432 +fps_max 0 -console -allow_third_party_software +clientport 911",
 "updated": "",
@@ -4751,6 +4949,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-8NtMX-UOi5C-kcjMA-6ONxu-UJAfD",
 "vm": null,
 "launch": "-tickrate 128 +fps_max 0 -freq 240",
 "updated": "",
@@ -4773,6 +4972,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-JHsE9-Z8L2j-W3C2R-YEDDq-4PkTL",
 "vm": null,
 "launch": "-freq 240 -refresh 240 -novid +cl_cmdrate 128 +cl_updaterate 128 +cl_show_team_equipment 1 -tickrate 128 +cl_interp 1 +cl_interp_ratio 2 -allow_third_party_software +clientport 27023 +mat_queue_mode 2",
 "updated": "",
@@ -4795,6 +4995,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-FTpnH-dYQiW-vvGYG-WhU7X-2p5qB",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -4817,6 +5018,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-6CSfk-i2UXF-LnJvk-ErefH-CFQAK",
 "vm": null,
 "launch": "-console -freq 360 +cl_interp_ratio 1 -refresh 360",
 "updated": "",
@@ -4839,6 +5041,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-ztEiM-4cesr-RkmLd-8cxtn-CPLoD",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -4865,6 +5068,7 @@
 "Offset Z": "-2"
 },
 "code": "CSRd8HFm7iTBA9fTkjbY6ixH7kNSMZYDkvqLMjSbCLT4Qh",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 2.5; viewmodel_offset_y -1; viewmodel_offset_z -2",
 "launch": "-novid +fps_max 999",
 "updated": "",
@@ -4891,6 +5095,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSFxfDM6Wy7oNtshrsOXOURStsYyqVdHwkQny9jL2RMpie",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -1.5",
 "launch": "-high -nojoy -allow_third_party_software",
 "updated": "",
@@ -4913,6 +5118,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-HqMGK-nFS6B-NUZOs-6yPaP-TA7yD",
 "vm": null,
 "launch": "-console",
 "updated": "",
@@ -4939,6 +5145,7 @@
 "Offset Z": "-2"
 },
 "code": null,
+"old": "CSGO-KXAAU-5EGSC-UKK2W-SJYSn-BW2bE",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y -2; viewmodel_offset_z -2",
 "launch": "-freq 360 -d3d9ex -novid +mat_queue_mode 2 +fps_max 400 +cl_interp_ratio 1 +cl_forcepreload 1",
 "updated": "",
@@ -4965,6 +5172,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSdxQSJ6j5EtFx8dK3sw97Dp2CXne9mxd2TGJvrRmAMN9C",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -4991,6 +5199,7 @@
 "Offset Z": "-1"
 },
 "code": null,
+"old": "CSGO-zFXbK-QcQRu-EEN4G-Np5c3-5KLvM",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1",
 "launch": null,
 "updated": "",
@@ -5013,6 +5222,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-bzGsv-nHHP5-Xyimy-wd9mr-VY2UO",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -5039,6 +5249,7 @@
 "Offset Z": "-1.5"
 },
 "code": null,
+"old": "CSGO-9MH9O-Dri4b-5XAT3-2AWHc-eCqpQ",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -freq 360 -high -no-browser",
 "updated": "",
@@ -5065,6 +5276,7 @@
 "Offset Z": "-2"
 },
 "code": "CSFySCOjc6z878rffez7ZVem3bTf6AiNDA7R8DZpOSEVQj",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -5091,6 +5303,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CStzqt6ojQMJTeacoRDJR3dhEot2K7ybQcdeXAjLPHDfVP",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 2.5; viewmodel_offset_y -2; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -5113,6 +5326,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-2FkOp-96Tje-nACvU-yPoL3-JTRJM",
 "vm": null,
 "launch": "+clientport 27032 -high +mat_queue_mode 2 -nojoy 1 -novid -allow_third_party_software -insecure",
 "updated": "",
@@ -5139,6 +5353,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS9GCYCBAtvkOC6zaFxs5hL3U9jDDsQ47HsfUiFYdjitbW",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-refresh 360 -high",
 "updated": "",
@@ -5165,6 +5380,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSBteUy9x6fJuunK8paehhO3uo6K97C7d5BE8sOWet7KiB",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -noaafonts -novid -high -console -nojoy -d3d9ex +mat_queue_mode 2 +mat_vignette_enable 0",
 "updated": "",
@@ -5191,6 +5407,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS62C8ZqWuKx7XoOLnEn75cdbdtMMJMBaH5AjAS63CFNqF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360",
 "updated": "",
@@ -5213,6 +5430,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-2w3SK-HasGr-BYazP-JL2Sv-o8veM",
 "vm": null,
 "launch": "-refresh 360",
 "updated": "",
@@ -5235,6 +5453,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-6yoXe-TEw9O-c8Nso-iW2hM-8jyHL",
 "vm": null,
 "launch": "-freq 360 -high -console",
 "updated": "",
@@ -5257,6 +5476,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -5283,6 +5503,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-allow_third_party_software -freq 360 +mat_queue_mode 2",
 "updated": "",
@@ -5309,6 +5530,7 @@
 "Offset Z": "-1"
 },
 "code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1",
 "launch": "-freq 360 + fps_max 999",
 "updated": "",
@@ -5331,6 +5553,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-y6V9p-JoTwE-G8oSy-qjGNt-6yFdH",
 "vm": null,
 "launch": "-novid -tickrate 128 -language english",
 "updated": "",
@@ -5353,6 +5576,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-ow9YS-CBVqR-uSZO7-uEAkA-CW9vO",
 "vm": null,
 "launch": "-novid -tickrate 128",
 "updated": "",
@@ -5379,6 +5603,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSyfsxdh9kMvqPPHKcFXdARD4iLPxwPLfLV2NVPFtYZVJe",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console -novid",
 "updated": "",
@@ -5405,6 +5630,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSyfsxdh9kMvqPPHKcFXdARD4iLPxwPLfLV2NVPFtYZVJe",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console -novid",
 "updated": "",
@@ -5427,6 +5653,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-w8ZJA-Fwb3b-iFyAx-iQ4zD-eKQNN",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -5453,6 +5680,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSOy6XAVuf4eVLKS4FdHJQSCNLZdFJ4ckYiM3OAtO4UGac",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console",
 "updated": "",
@@ -5475,6 +5703,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-oeDAi-pnFPC-8SadQ-EONzF-UDZ2Q",
 "vm": null,
 "launch": "-novid -d3d9ex -tickrate 128 +cl_updaterate 128  -freq 240 +mat_queue_mode 2 -language textmodorel",
 "updated": "",
@@ -5501,6 +5730,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSUH5Ouh8bG29ndasDHfXkSvpSZEYTZpqX3y4Mtb9aSJCX",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -5523,6 +5753,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-dLb2C-mKe2k-XQOk6-UBrGb-YcYwP",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -5549,6 +5780,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSRr9vkYvxysVvBtim8zbirJr5Rysuj7NT9CUFSHhUt9Gk",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -5575,6 +5807,7 @@
 "Offset Z": "-2"
 },
 "code": "CSDnEmzG2nnusXh2PzbNvL8uW6n3xRGDi2dMcBsGpJyLnR",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 2.5; viewmodel_offset_y -2; viewmodel_offset_z -2",
 "launch": "-nojoy -noaafonts +clientport 29027",
 "updated": "",
@@ -5597,6 +5830,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-niyeb-yLFrz-dNQCR-vmkVv-4jTiA",
 "vm": null,
 "launch": "-console -novid -freq 240 -tickrate 128 +cl_interp_ratio 1 +rate 768432 -language english +fps_max 0",
 "updated": "",
@@ -5619,6 +5853,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-LSwx4-nykVc-YRNSC-rVuiY-8Bu8O",
 "vm": null,
 "launch": "-novid -refresh 240 +mat_queue_mode 2",
 "updated": "",
@@ -5641,6 +5876,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-8VoyY-bKBL5-T2qXH-HtxsO-d4izO",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -5667,6 +5903,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS4Dnfx6zdcreCprHhaAGosUrywGAuPfPF7v9wbsBwdPAe",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "+cl_forcepreload 1 -console",
 "updated": "",
@@ -5689,6 +5926,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-AnVr8-Z6faO-YAXTD-6YsoR-EXYwP",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -5715,6 +5953,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CShRKw4iuRavYQumGNHdDN7dsnFhRoENMYG6L4bkXrwZCW",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-language english +cl_interp_ratio 1 +fps_max 301 -console",
 "updated": "",
@@ -5737,6 +5976,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-dbMav-WKx2e-8X32A-ab5kP-WD63L",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -5759,6 +5999,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-sHj3L-tyaPV-dy3Ko-U7Zok-jCdRF",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -5781,6 +6022,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": "-novid -tickrate 128 -high",
 "updated": "",
@@ -5807,6 +6049,7 @@
 "Offset Z": "-2"
 },
 "code": null,
+"old": "CSGO-BMCSu-OiCix-Cte3e-WkcjY-jrxeM",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -5829,6 +6072,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-Lm4EV-FHmib-Qtrmw-2mTXo-uTaUN",
 "vm": null,
 "launch": "-console +cl_interp_ratio 1 +mat_queue_mode 2 +cl_interp 0.1 -d3d9ex",
 "updated": "",
@@ -5855,6 +6099,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSoO8rcTtkQtcXi4WC7hfEceNb8nfoiuZk7W9BXpeYvQYE",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -5877,6 +6122,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-cCO5f-Q4kkZ-jUsTo-5mYeh-st6KQ",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -5903,6 +6149,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSnnQS9nGDmSTWcOUhhHYtmHapcCniCDV6sQJ72jcAh3Jc",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -5925,6 +6172,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-cRbQZ-zFyns-THwaD-UDJiw-RPNMB",
 "vm": null,
 "launch": "-freq 360  +rate 786432 +cl_interp 1 +cl_interp_ratio 2 +fps_max 999 -novid -console",
 "updated": "",
@@ -5947,6 +6195,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-fqED7-Gbn9W-q8mth-8aWiX-sntiB",
 "vm": null,
 "launch": "-novid -d3d9ex -tickrate 128 -freq 240 -refresh 240 -console",
 "updated": "",
@@ -5969,6 +6218,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-EpHwz-vfnMq-2LcVY-w8Gkc-Q6XXC",
 "vm": null,
 "launch": "-freq 240 -novid -tickrate 128 -allow_third_party_software",
 "updated": "",
@@ -5991,6 +6241,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-aXmQ2-FueY7-ppPkS-9DoZe-6ONMB",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -6013,6 +6264,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-6yoXe-TEw9O-c8Nso-iW2hM-8jyHL",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -6035,6 +6287,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-LHbBt-37iZM-4jBcK-ysCnY-rCKeB",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -6057,6 +6310,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-BacY8-nqFPU-QbbUa-pedsU-qDZ2Q",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -6083,6 +6337,7 @@
 "Offset Z": "-2"
 },
 "code": "CSynBUKDNkmHDz2GoZPHzD2owwa77FSURmch2huWV3SMiB",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y -1; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -6105,6 +6360,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-HxGq5-6ywwy-bO3rz-6semp-qKBHJ",
 "vm": null,
 "launch": "-refresh 360",
 "updated": "",
@@ -6127,6 +6383,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-DKGPy-dibUn-59fBr-wuxbe-AioUE",
 "vm": null,
 "launch": "-novid -tickrate 128 -freq 240",
 "updated": "",
@@ -6149,6 +6406,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-RbUaB-z6brX-26LSb-bnf79-ZmRBD",
 "vm": null,
 "launch": "-console -novid -w 1024 -h 768 -tickrate 128 -freq 240",
 "updated": "",
@@ -6175,6 +6433,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSiYDMJtxFB33QGJ4UyJBMiFt8k9QP6TOC4ehJttkixfHi",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -6201,6 +6460,7 @@
 "Offset Z": "-1.7999999523162842"
 },
 "code": "CSbn36zhLiLOdABrJZQE9xOHJJnQOm2xpEcrkKOeYAe4TV",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -1.8",
 "launch": "-novid -allow_third_party_software",
 "updated": "",
@@ -6223,6 +6483,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-xUeK6-jj7Uj-QkJtx-cHwYT-XdTOG",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -6245,6 +6506,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-FRsHi-ox42x-vCcqu-GHho7-Thj5P",
 "vm": null,
 "launch": "-freq 240 -novid -tickrate 128",
 "updated": "",
@@ -6271,6 +6533,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS8jZZdWiBtTRpTuaFr5r5WHNPfyxjSvYLifWAoKcGtozA",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "+rate 786432 -novid -high +cl_interp_ratio 1 +cl_interp 1 +fps_max 320 -language german +mat_queue_mode 2",
 "updated": "",
@@ -6297,6 +6560,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSF5QOXSt8HsLzNDdXwUUWkR6JsQokQ6KmJxfNzrPurHwO",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -6323,6 +6587,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSyjmqJxR5MfNk9hFADijndWZm3NK23PyCEoOwXvA8ABfK",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 1; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-novid +cl_interp_ratio 1 +mat_queue_mode 2 -allow_third_party_software",
 "updated": "",
@@ -6349,6 +6614,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSASeqrF5f5Ts4QiUh5twGmuMzGZQhYRoxvBjTdenTrEPJ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-novid -high -freq 240 -tickrate 128 +rate 786432",
 "updated": "",
@@ -6371,6 +6637,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -6393,6 +6660,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-zxes3-moppp-xEoFC-XiDfX-miCcO",
 "vm": null,
 "launch": "-console -novid -refresh 240",
 "updated": "",
@@ -6419,6 +6687,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSroDvchYV5dZwtOWmx8BpiNwejQoFXYmDSGztQdDhXwGF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -6441,6 +6710,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-YaywQ-JMjpG-RA64A-HyG2r-QT43L",
 "vm": null,
 "launch": "-freq 360 -console -allow_third_party_software",
 "updated": "",
@@ -6467,6 +6737,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS85BNiYmCEFF3UfM7siYVWTxyM6wj3s8OjnptS89W9JNQ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console",
 "updated": "",
@@ -6489,6 +6760,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-WTmz6-AFKK6-jTnJx-RJeya-bZmbN",
 "vm": null,
 "launch": "-novid -high -console",
 "updated": "",
@@ -6511,6 +6783,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -6537,6 +6810,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CScy4OQH2Lp895mUwh373cPXGnNbribXUaWw5kKj6jjMYk",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -freq 360 +rate 786432 +cl_interp_ratio 1 +fps_max 0",
 "updated": "",
@@ -6559,6 +6833,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-VP7Wo-97kzG-MUvzK-mDink-MAbYO",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -6581,6 +6856,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-7RqbF-2oP5r-ENixx-EkdT8-JcP6H",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -6603,6 +6879,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-R8z2B-OFvoW-iBchD-E4VUP-oZT4M",
 "vm": null,
 "launch": "-allow_third_party_software -untrusted -console -freq 240 -tickrate 128 -high -novid -nod3d9ex all disabled",
 "updated": "",
@@ -6625,6 +6902,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": "-novid -tickrate 128 -freq 240",
 "updated": "",
@@ -6651,6 +6929,7 @@
 "Offset Z": "-2"
 },
 "code": "CSXiqHYcSvN52rSa7D9KxPK9chOHCews6XW6YbeiLZKGhF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -6677,6 +6956,7 @@
 "Offset Z": "-2"
 },
 "code": "CS9ui8NFr7rANsuoGvQ9qbSC4htRQHeHBWzbFU2FGYXaRe",
+"old": null,
 "vm": "viewmodel_fov 65; viewmodel_offset_x -0.5; viewmodel_offset_y 1; viewmodel_offset_z -2",
 "launch": "-language english +cl_interp_ratio 1 -freq 360 +fps_max 301 -console",
 "updated": "",
@@ -6703,6 +6983,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSGG4CQSnbQQcyx7OsxcmWaGezA5RCGcVwdLboxrQmEKJA",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 +fps_max 900 -nojoy -allow_third_party_software",
 "updated": "",
@@ -6729,6 +7010,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSUfziZxRNiXBBkD3ewnOwK3nnWPKdzh4M8evcby6hZr9f",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -6755,6 +7037,7 @@
 "Offset Z": "-1.5"
 },
 "code": null,
+"old": "CSGO-Maxx4-yRytP-8C9Py-pOA9v-xmNsE",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -6777,6 +7060,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -6803,6 +7087,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSYoQsrcUUNz8pVMsYTiL39UHL6x9xZwiRGG997JVFQKCX",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -6825,6 +7110,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-kPAqz-kZMOT-fNk7s-Nkwom-6dZsO",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -6847,6 +7133,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-psEMK-Du32G-FxrTr-rmRuZ-VqnkP",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -6869,6 +7156,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-ULvCH-4OKs2-UjFLo-b82Ua-YcOUD",
 "vm": null,
 "launch": "-console -freq 360 -refresh 360 -high",
 "updated": "",
@@ -6895,6 +7183,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console +mat_queue_mode 2 +cl_forcepreload 1",
 "updated": "",
@@ -6921,6 +7210,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSA6NWxCSuVWiXyVhAHoRUS8bfcZuAjWqBOT4PqzRs4hoM",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5;",
 "launch": null,
 "updated": "",
@@ -6943,6 +7233,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-RAsxm-aUHen-YMPU4-DhsuE-teG4C",
 "vm": null,
 "launch": "-console -novid -freq 240 -w 1280 -h 960 -tickrate 128 +cl_cmdrate 128 +cl_updaterate 128 -allow_third_party_software",
 "updated": "",
@@ -6969,6 +7260,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -6995,6 +7287,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -novid -allow_third_party_software +mat_queue_mode 2 +cl_interp_ratio 1",
 "updated": "",
@@ -7017,6 +7310,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-YZtnE-rv5wh-fHHpL-psS4r-uoKjC",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -7043,6 +7337,7 @@
 "Offset Z": "-2"
 },
 "code": null,
+"old": "CSGO-8dQFB-8bPjm-kOKrB-EJkdM-O5MTK",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -7069,6 +7364,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSsxmaYS9vTsdM8SMJzTyrVWZfwZtkBWJMOGX5k9hS6Y9h",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -rate 786432 +cl_interp_ratio 1 +fps_max 500 +clientport 26007 -allow_third_party_software",
 "updated": "",
@@ -7091,6 +7387,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-jB8ib-W9ABU-UJrvy-KP29a-iuSyL",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -7117,6 +7414,7 @@
 "Offset Z": "-2"
 },
 "code": "CShRKw4iuRavYQumGNHdDN7dsnFhRoENMYG6L4bkXrwZCW",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -2",
 "launch": "-freq 360 -nojoy -high -allow_third_party_software",
 "updated": "",
@@ -7143,6 +7441,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSa75PfiyHzfL6WJFuPCZeTJtcsxujmSEtXRkJd9BuUuja",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-novid -nojoy -high -freq 360",
 "updated": "",
@@ -7169,6 +7468,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSRvEVtji5i26hufcwpHCeZcjeyNRd6o2A7PZbeiLZKGhF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -7191,6 +7491,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-aRZad-YO3Nt-r3c2t-5692n-Ed7iL",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -7213,6 +7514,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-5ho3D-YOTCE-RWztS-heJRK-teG4C",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -7239,6 +7541,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSzNi6sduVX3NneSYhz4pH3VkwS5CrAjXREQuvibQoOohD",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-high -console +r_dynamic 0 +cl_forcepreload 1",
 "updated": "",
@@ -7265,6 +7568,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS5728FZe8vevyKuLLKwEcake4G6f6qjznpi3fXvA8ABfK",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -allow_third_party_software",
 "updated": "",
@@ -7291,6 +7595,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSOzwu3rQ8oWJEBaUhs2CbRvPKawJGM7ArCrvvDn6mb9QB",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "+fps_max 450 -freq 360 -allow_third_party_software",
 "updated": "",
@@ -7317,6 +7622,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSKkTs9ZNn57aF7RnnKAGwZDRF4biY6dFC3PFaEsJWAjvQ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -7339,6 +7645,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-8ajr7-tJh7m-xUv6R-rkMBA-CrrBE",
 "vm": null,
 "launch": "-refresh 360",
 "updated": "",
@@ -7361,6 +7668,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-Oi38Z-qyYYO-iv9Pn-GjwrN-eaiGH",
 "vm": null,
 "launch": "-console -freq 360",
 "updated": "",
@@ -7383,6 +7691,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-ns7ej-BG4Lv-cZJu9-feT48-7xAkE",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -7409,6 +7718,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSo2TZkEu68m9Bt8O9czZYLmGHsjY8BwMKhtS9dAYZxLRf",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360",
 "updated": "",
@@ -7431,6 +7741,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-4z2in-hTr64-Bs333-JRyLn-OHsuL",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -7457,6 +7768,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CScrCqExO5tvBnEySVqtB3tTPuvoF3TvdQOrGa5hXfA88D",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -nojoy",
 "updated": "",
@@ -7479,6 +7791,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-mTDFx-GjdWu-hC7XY-UQ6uu-OESZQ",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -7505,6 +7818,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSxDsBovr3s3PWx4Epu3ui8vvErs4omqOZ3bvMJ2sajzhi",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-allow_third_party_software",
 "updated": "",
@@ -7527,6 +7841,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-eBWQZ-J9NMt-zMoSf-JroWC-8MUnB",
 "vm": null,
 "launch": "-novid -console +mat_queue_mode 2 +r_drawtracers_firstperson 0 +cl_interp_ratio 1",
 "updated": "",
@@ -7549,6 +7864,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-2bQJx-vS28Y-kPnpR-e3VFx-7xDEB",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -7571,6 +7887,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-b6SyE-hCPZT-mns2h-bVFOu-Z4OtQ",
 "vm": null,
 "launch": "-high +mat_queue_mode 2 -d3d9ex -allow_third_party_software",
 "updated": "",
@@ -7593,6 +7910,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-O6Yk3-tErnG-JeWFs-5Bnem-on3xK",
 "vm": null,
 "launch": "-freq 360 -refresh 360 -console -high",
 "updated": "",
@@ -7619,6 +7937,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -7641,6 +7960,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-wAD3c-ykt5L-zvZ98-vBisR-6sWPA",
 "vm": null,
 "launch": "-allow_third_party_software -noreflex +fps_max 0",
 "updated": "",
@@ -7663,6 +7983,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-uz2uo-svBEW-RQBFk-f26qm-SeHdH",
 "vm": null,
 "launch": "-freq 360 -novid -allow_third_party_software +cl_interp_ratio 1",
 "updated": "",
@@ -7689,6 +8010,7 @@
 "Offset Z": "-1"
 },
 "code": "CSiDnZBAGGG7h4sbNXouhFjP8RZmKL63RyYpVutHodzbjb",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1",
 "launch": "+cl_forcepreload 1 +cl_interp 0 +cl_interp_ratio 1 +mat_queue_mode 2 +r_dynamic 0 -d3d9ex -nojoy +rate 786432",
 "updated": "",
@@ -7715,6 +8037,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS2uFV86LibVHXGXcsLLGeaG8mz6n3tRFY5Ce3UyVvGZ2c",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -7741,6 +8064,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSh5O6przvphdWhMKcUUw2FLzTT5zQUr4HySKcHvNE227H",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -refresh 360 -nod3d9ex -noaafonts +mat_queue_mode 2 +mat_vignette_enable 0",
 "updated": "",
@@ -7767,6 +8091,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSRhLhv72RPrGePDC7oNF2oPUqSSqFczKTkhAQm8byXdxJ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -7793,6 +8118,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSrPSxt5uXMdtRu5jqcpCUaPxL5JTdt55cBZVxRftokBvS",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -7819,6 +8145,7 @@
 "Offset Z": "-2"
 },
 "code": "CS8t7arBB5ciWmsyktOawwOZTQ2MzJDAKA26byEpBGA5aZ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-novid +rate 786432 -freq 360 -w 1920 -h 1080 +fps_max 400 +mat_queue_mode 2 -allow_third_party_software",
 "updated": "",
@@ -7841,6 +8168,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-kZqbr-wPWtj-2rV29-TmP4q-9r8KQ",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -7867,6 +8195,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSzNbubFGZiZaCf4qo2s99ZEQn69yvfoWhiSK2RAoPXFZB",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -7889,6 +8218,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-EK62T-iBqNC-6uhkQ-jXy9o-ZbT4M",
 "vm": null,
 "launch": "-refresh 240 -novid -high -tickrate 128 -d3d9ex",
 "updated": "",
@@ -7911,6 +8241,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -7933,6 +8264,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-QD5qT-o56yS-8Kc99-52F6S-7T8SA",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -7955,6 +8287,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -7977,6 +8310,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-esn3h-qMPwk-EpKfa-Yevca-SHjeC",
 "vm": null,
 "launch": "-console",
 "updated": "",
@@ -8003,6 +8337,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSCktPODxnP6pMEwXYC2nR9oZuN3QDObCZGthj6Q9K889e",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -8025,6 +8360,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-xeUtE-NVA8H-nyiez-ovMOc-POwLA",
 "vm": null,
 "launch": "-novid -tickrate 128 -freq 240",
 "updated": "",
@@ -8051,6 +8387,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS2YnYFo2DwtahfT38AoAOydWEXuihkUmhkbdrWZxBThZe",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-language english",
 "updated": "",
@@ -8073,6 +8410,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": "-freq 240 -console +cl_interp_ratio 1 +cl_cmdrate 128 +cl_updaterate 128",
 "updated": "",
@@ -8099,6 +8437,7 @@
 "Offset Z": "-1.5"
 },
 "code": null,
+"old": "CSGO-WEkWA-rwUKL-O9w5a-rYNAk-cq36A",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-novid -d3d9ex -nojoy -allow_third_party_software -no-browser -console -high",
 "updated": "",
@@ -8125,6 +8464,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS8Sx9epdkLnBNW5NYf2j5kuFXKxBnkTezvJRLtaOjeSsc",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -allow_third_party_software",
 "updated": "",
@@ -8151,6 +8491,7 @@
 "Offset Z": "-1"
 },
 "code": "CSW7NHCAshaT2ZCQ64wJm4oCbT9MiEXDMOrkryYGUDGpmT",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1",
 "launch": null,
 "updated": "",
@@ -8177,6 +8518,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CStO692WZw6PKTQF8CTqbdG66XaLaAokVbcY6pTwVZHHtZ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -8199,6 +8541,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-NMNLq-8tOvS-DNuB7-XENfp-sBPEL",
 "vm": null,
 "launch": "-freq 240 -novid -tickrate 128 -high -refresh 240 -d3d9ex -language mawth +exec autoexec -allow_third_party_software",
 "updated": "",
@@ -8225,6 +8568,7 @@
 "Offset Z": "-1"
 },
 "code": "CS9z2AZNLAqMyivPrCovpbbONamLtvftja4CywchTa5S4V",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1",
 "launch": null,
 "updated": "",
@@ -8247,6 +8591,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-FWHnR-oBRPp-jFqsR-AThRT-CwUKF",
 "vm": null,
 "launch": "+cl_interp_ratio 1 -high -refresh 360 +mat_queue_mode 2 -d3d9ex -allow_third_party_software",
 "updated": "",
@@ -8269,6 +8614,7 @@
 "Частота обновления": "400Hz"
 },
 "code": null,
+"old": "CSGO-kq3XB-Td2vr-mzi7a-3z9uy-f8KvM",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -8295,6 +8641,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSCVSemskpLUhdBP7vLnKaq8zytYAxxenJDOTNvdkk8Bhm",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-high -refresh 360 +mat_queue_mode 2 -d3d9ex -allow_third_party_software -console",
 "updated": "",
@@ -8317,6 +8664,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-FKs3f-PUhdx-XbAXn-iAfYP-UQxoO",
 "vm": null,
 "launch": "+cl_forcepreload 1 +fps_max 401 -nojoy -novid +mat_queue_mode 2 +clientport 27023 -freq 360",
 "updated": "",
@@ -8339,6 +8687,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-LF74J-YCi9K-nuobd-6ZUFc-NCmDA",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -8361,6 +8710,7 @@
 "Частота обновления": "144Hz"
 },
 "code": null,
+"old": "CSGO-xUqT7-qAqcZ-CwPLk-S4K4W-eNNMB",
 "vm": null,
 "launch": "-novid -console -language english +rate 786432 +cl_cmdrate 128 +cl_updaterate 128 -tickrate 128 +fps_max 0 +cl_interp 1 +cl_interp_ratio 2",
 "updated": "",
@@ -8387,6 +8737,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSGtxuMi3E4CrM2dvsSiaFqe2Mjm4jY8XAGYtevfvB8mJd",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console",
 "updated": "",
@@ -8409,6 +8760,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-4YeOW-duVos-uWnkQ-bJpYv-wWJGG",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -8435,6 +8787,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSeJho7pXz6Lk28cECf3wjdUFFUwtjGNA7kkORGzsajzhi",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y -1.5; viewmodel_offset_z -1.5",
 "launch": "-console -high",
 "updated": "",
@@ -8461,6 +8814,7 @@
 "Offset Z": "-2"
 },
 "code": "CSOdVtE9ftvU6w9HKf6VyMMXCL9EAKWutNTNSoYsDeOSrB",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-novid",
 "updated": "",
@@ -8483,6 +8837,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-NRwft-SHvpA-Ph6NM-dXNEQ-Rx6KQ",
 "vm": null,
 "launch": "-novid -tickrate 128 -high -freq 240 -console -allow_third_party_software",
 "updated": "",
@@ -8505,6 +8860,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-K4Sj9-ydOuB-t7Qxn-9M9dS-xUX9G",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -8531,6 +8887,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSU6xarNbozBafqdevowLx6qtiGORd6o2A7PZbeiLZKGhF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console",
 "updated": "",
@@ -8553,6 +8910,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -8579,6 +8937,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSYScAA3jBt3rwqEDuUC4XYUdz4DOnj4U8S8PdwosemHzC",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -nojoy  +cl_forcepreload 1 -freq 360",
 "updated": "",
@@ -8605,6 +8964,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSFU6RHe4uF4oBZCMvVBprGVQxmBAQ6ZMadEtNH8kypabX",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console +cl_interp 1 +cl_interp_ratio 2 +rate 786432 -language english +fps_max 400 -allow_third_party_software",
 "updated": "",
@@ -8627,6 +8987,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-PQ63G-fxqnb-uUauV-RGsSL-cPX9G",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -8649,6 +9010,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-nr9YQ-s47WN-oFAtW-RXVrR-LYtBE",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -8675,6 +9037,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSfUoaVL7B8ZPGkShiDPZbmiLbdQqP6u2vRzJLMLDUvAZh",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-novid -refresh 360 -high",
 "updated": "",
@@ -8697,6 +9060,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-JZDVm-POy3m-X2vdh-JttCE-D8izO",
 "vm": null,
 "launch": "-freq 240 -console -novid -tickrate 128",
 "updated": "",
@@ -8723,6 +9087,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSQ2tO5DDT3Ci7t9dRtJBLhjXTQym4KjhvDTvKcAZRLNnR",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -8749,6 +9114,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSBputjkCKN3jRT6UwXxUzCuLsTZkHPWLDqchG3uMNdzkW",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -8771,6 +9137,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-Wxvcp-r6yGB-L4wWV-zfTak-6KchQ",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -8793,6 +9160,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-9xV7u-4ipic-JEXTL-3oJUn-J9T8N",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -8819,6 +9187,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSpmmGMmFRA7ZiuSFzbnfL8HGhdBGsVsCYvAPZXV2VJfSa",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5;",
 "launch": null,
 "updated": "",
@@ -8845,6 +9214,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSi4KG2pUsGBuaYx3KwfL4bbrUZ8kbMGRRRDnBYTJtjhPn",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console -nojoy -allow_third_party_software",
 "updated": "",
@@ -8867,6 +9237,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-jGDP9-2xQrG-nPhET-5shRy-8bBAA",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -8893,6 +9264,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSfUwyvLtARFJuQDtqfWmAua8OyHTCeyUrXLDOpcQoOohD",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -8919,6 +9291,7 @@
 "Offset Z": "-2"
 },
 "code": "CSkYWFYWHCsjNXAudLQLXcWP8aMFbhCAfyRUdPyhiVswYC",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-freq 360",
 "updated": "",
@@ -8941,6 +9314,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-QJnho-mEXQQ-tKzhu-m6riH-HaxTC",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -8967,6 +9341,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSuq2s7Zi8n9UttVhfJZ9p5vRMwOynmcvwpGK5sMcwOAYF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -8993,6 +9368,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSU6vJTj7WjJRL6adAzkzhHuDRXmSDp35N9a6Tz9nPXFZB",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -d3d9ex -allow_third_party_software +cl_threaded_bone_setup 1",
 "updated": "",
@@ -9015,6 +9391,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-4a954-cxOkF-KtWjh-BMsLR-HiTiA",
 "vm": null,
 "launch": "-novid -tickrate128",
 "updated": "",
@@ -9041,6 +9418,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSjD5zy43TAXHmGcCvZYiAaABqMZZhnknAqfoC9NB2xOym",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-language english +cl_interp_ratio 2",
 "updated": "",
@@ -9063,6 +9441,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-taxt8-ieE9R-OaPOm-qbFkR-is4YP",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -9085,6 +9464,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-FNOLG-fQcPX-V8P7K-VqtAf-ZbJaA",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -9111,6 +9491,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSQzr8Fszf5zoevoF8equwbHFLBKBdEtLpYDQonBB6zeGG",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-high -console",
 "updated": "",
@@ -9133,6 +9514,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-GQ8hu-RqZox-kbv4M-jTUFc-NCmDA",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -9155,6 +9537,7 @@
 "Частота обновления": "360Hz"
 },
 "code": "CSsb2JfBzLBXV2Eca8mOebWDxQEHmU3xWLtLY2VdnTrEPJ",
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -9181,6 +9564,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSo5h7uxi9ROKHD2qb3DJRW9Ff6XUDbQsDDs8txismsc9B",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -high -nojoy -allow_third_party_software",
 "updated": "",
@@ -9203,6 +9587,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-NmcdV-ORLFj-vKC4W-LV6zW-4fWjM",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -9229,6 +9614,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-novid",
 "updated": "",
@@ -9251,6 +9637,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-35Muy-xQjK4-3YEOM-NqrWS-ByUrC",
 "vm": null,
 "launch": "+fps_max 300 -freq 360 -novid -rate 786432 +cl_interp_ratio 1 -allow_third_party_software -high",
 "updated": "",
@@ -9277,6 +9664,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -9299,6 +9687,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-V2d2V-CFPGF-ZJkvZ-bDL65-HsnkP",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -9325,6 +9714,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CStrKB7iHKZkRokbJTwqBYJRusvT4VS4OPEdNFK5QhC3ze",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "+fps_max 999 +fps_max_menu 999 -rate 786432",
 "updated": "",
@@ -9351,6 +9741,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSWuis4FjbuSwowtXoPU63OsCbkS93qjkywecFtEqAiUEP",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-noaafonts -console-freq 360 +mat_queue_mode 2 +fps_max 999 -high +cl_Interp_ratio 1 +cl_interp 1 +r_dynamic 0 -language english",
 "updated": "",
@@ -9377,6 +9768,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSFSeRKbPTW9uokYFQjqyiTGZLZWWqUxLALJc8dHV5bq8E",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -9403,6 +9795,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSmruJvT2oNMbuQTnT7AxpUbmoAippt23rntOEkDXkT7wL",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-allow_third_party_software -nojoy -high",
 "updated": "",
@@ -9429,6 +9822,7 @@
 "Offset Z": "-2"
 },
 "code": "CSFW4qrpz6zk3sCOJevF2KdHWakKUKJVQ8O2SOpjKiwEMU",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "+fps_max 0 -novid -nojoy",
 "updated": "",
@@ -9451,6 +9845,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -9477,6 +9872,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSWPGeYajpojH3bbuBd4qQzymN44JiquDNSTUZNxVvGZ2c",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-high -novid -freq 360 -nojoy -d3d9ex",
 "updated": "",
@@ -9503,6 +9899,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSK6OkBVkhmciDB8JsB8ZStm5vjrbtN6qpDNnAS63CFNqF",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -9529,6 +9926,7 @@
 "Offset Z": "-1.5"
 },
 "code": null,
+"old": "CSGO-iBvDM-4LSKq-f32MX-NQ5sq-wU5cQ",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -9551,6 +9949,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-pkNbJ-npHOi-Cz4nO-Vh8Kd-zhrqK",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -9573,6 +9972,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-hSp7M-nbzs8-PJktz-p8ARF-ZVkoE",
 "vm": null,
 "launch": "-freq 240 -allow_third_party_software -novid -console -tickrate 128",
 "updated": "",
@@ -9595,6 +9995,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-y74Xk-crxAo-5N9p4-LQnQ4-KS8SA",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -9617,6 +10018,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-Ra2z2-djWeh-ZFqAK-rrKOZ-SihdJ",
 "vm": null,
 "launch": "-novid -console +cl_interp_ratio 1 -language english +fps_max 300 -freq 360",
 "updated": "",
@@ -9643,6 +10045,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSHZJowmcXaUVz57pSOTSCRPU5x887Wq65OuOGCVi9JDAA",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -9665,6 +10068,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-FunwF-PFjvO-ZbWSt-CYGmQ-rrZQM",
 "vm": null,
 "launch": "-allow_third_party_software -cl_color 0 -high -tickrate 128",
 "updated": "",
@@ -9691,6 +10095,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSdGxSqoRFGzp4T5ESrXeqYNfUVFQf7hSJY8rTcXqyCjhj",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -9717,6 +10122,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSGCyktGRa2puSAfMUdycvxdbGnLYBOjY582Gh8iKiwEMU",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5;",
 "launch": "-freq 360 -rate 786432 -nojoy -high",
 "updated": "",
@@ -9739,6 +10145,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-wAD3c-ykt5L-zvZ98-vBisR-6sWPA",
 "vm": null,
 "launch": "-noforcemaccel -noforcemparms -novid -freq 240 -refresh 240 -console -tickrate 128 -high -console",
 "updated": "",
@@ -9761,6 +10168,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-57yZh-xpkao-fUbOx-fO6L4-9DmDA",
 "vm": null,
 "launch": "+cl_forcepreload 1 -snd_headphone_pan_exponent 2 -snd_front_headphone_position 45 -snd_rear_headphone_position 135",
 "updated": "",
@@ -9783,6 +10191,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-4hcMH-zsjCn-omubc-eu9iA-YZRVP",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -9805,6 +10214,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-yGYK6-F9Mmd-AOupZ-Aq2mD-DHWzE",
 "vm": null,
 "launch": "-console",
 "updated": "",
@@ -9827,6 +10237,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-nCfX7-54ue9-aC5eV-6Womf-Q6izO",
 "vm": null,
 "launch": "-console +clientport 27017",
 "updated": "",
@@ -9849,6 +10260,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-QPyaB-AxteP-5Nu4f-w58c2-2XT4M",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -9871,6 +10283,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-HETsd-RfMas-6GExZ-5YGop-BhiaB",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -9897,6 +10310,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS6zUjP7YJrbEJdKnjiTP3dB443UBF33O9ejnRxZ3GYMeN",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-language english -freq 360 -allow_third_party_software",
 "updated": "",
@@ -9923,6 +10337,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSEiYpZXkCrBYpfahwyvqONozSFZqNPmxhbzqTmwi37QSb",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y -1; viewmodel_offset_z -1.5",
 "launch": "+cl_interp 1 +cl_interp_ratio 1 +cl_color 2 +fps_max 0 -freq 360 -language english",
 "updated": "",
@@ -9945,6 +10360,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-td8s8-kfyi5-PtiK2-A8kVS-JNeZH",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -9967,6 +10383,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-aiBuu-4tYnX-oeRbe-NJwEc-FrCJC",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -9989,6 +10406,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-jo6XK-JdbML-ruziZ-4MjwB-hVaUN",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -10011,6 +10429,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-BSmDr-3s93p-UyCQP-7apb5-L4hWA",
 "vm": null,
 "launch": "-novid -console -freq 240 -tickrate 128 -allow_third_party_software",
 "updated": "",
@@ -10037,6 +10456,7 @@
 "Offset Z": "-2"
 },
 "code": "CSVHrpFASiDSp3t3SEYKXfcWZm3NK23PyCEoOwXvA8ABfK",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 0; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -10059,6 +10479,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": "-novid -high -freq 240 -tickrate 128 -console",
 "updated": "",
@@ -10081,6 +10502,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-VrNaD-XtVf9-tudKR-QfTBJ-mzxsP",
 "vm": null,
 "launch": "-high -refresh 360 -console",
 "updated": "",
@@ -10107,6 +10529,7 @@
 "Offset Z": "-2"
 },
 "code": "CSZ8i9XFHhJKmG5jFQOwertuuqr7kkafcTEqKpapcqCOrh",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "+mat_disable_fancy_blending 1",
 "updated": "",
@@ -10129,6 +10552,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-Ki3rs-mS8Mv-zTqqc-mOyXo-uTaUN",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -10155,6 +10579,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSRnXMDxjVPr78TqYCvDEOLa2LEPynmcvwpGK5sMcwOAYF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -10181,6 +10606,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -10203,6 +10629,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-XtAoy-XXJLm-WosBo-qhix8-BTX9G",
 "vm": null,
 "launch": "-freq 360",
 "updated": "",
@@ -10229,6 +10656,7 @@
 "Offset Z": "-1.8"
 },
 "code": "CSKe2cxPFJVSwODBTWASjw9G2ntYQpZnQPYqvGipW3SMiB",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 1.8; viewmodel_offset_y 2; viewmodel_offset_z -1.8",
 "launch": "-freq 360 -console -allow_third_party_software",
 "updated": "",
@@ -10255,6 +10683,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSLki7PSOTDGnUsVE3aqSjwKsh4KcPrJdV5aTpFw625Vab",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-refresh 360 -console",
 "updated": "",
@@ -10277,6 +10706,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-Mbsb2-rHbOA-rDcGB-KmztJ-Zt5qB",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -10303,6 +10733,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSWEE2kCuzKU2WceWbCY7Tw69ZMVqsRXtha7bONMpCsycS",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "+rate 786432 +fps_max 401 -freq 360 +cl_interp_ratio 1",
 "updated": "",
@@ -10329,6 +10760,7 @@
 "Offset Z": "-2"
 },
 "code": "CStR6OQVnJhnmcseO6UOiaZa75DbrkBfZSt72EGyKfnjvQ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -2",
 "launch": "-console -freq 360 -high +cl_interp_ratio 1",
 "updated": "",
@@ -10355,6 +10787,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSThir7iLvjDW8FP7PWfB2956Yh3bFzhRr4kDfSbw9ZAoO",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -10381,6 +10814,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSf3wunTPNSA8J888cjm35rSaZk9GnjpSXRVuiT62LsLUU",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-novid",
 "updated": "",
@@ -10403,6 +10837,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-jiJ3u-rCaHY-m4Jye-zrqZs-qKwLA",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -10425,6 +10860,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-M9pvk-HRBcs-Je3oq-Roi7d-xGCEB",
 "vm": null,
 "launch": "-novid +cl_interp_ratio 1 +mat_queue_mode 2 -tickrate 128 -allow_third_party_software +fps_max 301 +fps_max_menu 301",
 "updated": "",
@@ -10447,6 +10883,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-2PL2D-JJLwo-tQrxx-DYCMu-PmRqJ",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -10469,6 +10906,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-hRQPV-yjAYD-fObuD-t8TGB-NkUCP",
 "vm": null,
 "launch": "+fps_max 300 -console -freq 360",
 "updated": "",
@@ -10495,6 +10933,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSA27ke3j3WA4XH4Y4vab5nNn8Pvstw6YhZyZSmtAQCZQD",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -10517,6 +10956,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-Jhfkc-4UpR6-DJftC-VfGek-pL3ED",
 "vm": null,
 "launch": "-console -novid -allow_third_party_software",
 "updated": "",
@@ -10543,6 +10983,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSjVbYTjhXB7ox4RbL3LFxe8AfU3Nc7ki3H9dWzxLXAmHC",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console",
 "updated": "",
@@ -10565,6 +11006,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-WsMwV-M9s5R-LAfLJ-ZWVO4-KSMPJ",
 "vm": null,
 "launch": "+fps_max 400 +mat_queue_mode 2",
 "updated": "",
@@ -10591,6 +11033,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSPEyYqL4iRRcRCJ8ptyfGJKyjuVpB838nnNQUGBiRbKRf",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -novid +fps_max 0 -refresh 360 -untrusted -allow_third_party_software",
 "updated": "",
@@ -10613,6 +11056,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-ntpyU-KYeLu-kj7zv-8ZL3O-4JDhP",
 "vm": null,
 "launch": "-tickrate 128 +fps_max 0 -novid -nojoy",
 "updated": "",
@@ -10635,6 +11079,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-aJ3x5-4ZJGo-S7S2t-TWwGt-XkjWA",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -10661,6 +11106,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSrbsrXONBtB6pwJKFHRzaxfyvYzDwZzKE6wOJfFoPXFZB",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -1.5",
 "launch": "+rate 786432 +cl_interp_ratio 1 +fps_max 401 -language english +mat_queue_mode 2",
 "updated": "",
@@ -10687,6 +11133,7 @@
 "Offset Z": "-2"
 },
 "code": "CSnBAzYp5uNERqbePBrROJnWAHTV5Lop7nj4yGRzEYpX5R",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 2; viewmodel_offset_y -2; viewmodel_offset_z -2",
 "launch": "-high -novid -freq 360",
 "updated": "",
@@ -10709,6 +11156,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-Ui6qs-vCEmb-cD3Ow-jSuBJ-kjLzN",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -10731,6 +11179,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -10753,6 +11202,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": "-tickrate 128 -clientport 27005 -freq240 -d3d9ex -high -novid -refresh240 +mat_queue_mode 2 +fps_max 0 -language bananagaming -allow_third_party_software",
 "updated": "",
@@ -10775,6 +11225,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-Ui6qs-vCEmb-cD3Ow-jSuBJ-kjLzN",
 "vm": null,
 "launch": "-freq 360 -console",
 "updated": "",
@@ -10801,6 +11252,7 @@
 "Offset Z": "-2"
 },
 "code": "CSH9vNGmptGZRzVVfiUcji9uHD3sa28RtpDy8P2Cjzwv3X",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -10823,6 +11275,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-zjqWK-TZtbN-tOJEO-Sa7tc-apYbD",
 "vm": null,
 "launch": "-novid -high -freq 360 -tickrate 128 -nojoy +cl_forcereload 1",
 "updated": "",
@@ -10845,6 +11298,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-xO8Gf-YQfxG-Ak3iF-A95TS-5tnkP",
 "vm": null,
 "launch": "+cl_forcepreload 1 -novid -tickrate 128 +mat_queue_mode -1 +fps_max 400 +cl_interp_ratio 1 +cl_interp 0.1 -refresh 240 -d3d9ex",
 "updated": "",
@@ -10871,6 +11325,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSvA37Mou5tyXnWY3mN5u6UpZsmo8ryb5XW8b4wJdmsO3Z",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console",
 "updated": "",
@@ -10893,6 +11348,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-sqM38-qQOXH-wTyJq-PkvCx-8HSuK",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -10915,6 +11371,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-EoxhP-kJfGB-5PZVM-hD8YX-MDr7C",
 "vm": null,
 "launch": "-refresh 240 -freq 240 -novid -console -tickrate 128 +clientport 27007 -allow_third_party_software -untrusted",
 "updated": "",
@@ -10937,6 +11394,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -10959,6 +11417,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-tDGjB-hRyJJ-xKpB4-W6zvj-F2fyC",
 "vm": null,
 "launch": "-console -freq 360 -high -allow_third_party_software",
 "updated": "",
@@ -10981,6 +11440,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-VyNhh-pssYU-ksKSF-EXyHZ-u66yD",
 "vm": null,
 "launch": "-w 1440 -h 900 -full -freq 240 -console -tickrate 128 -novid -nojoy +cl_threaded_bone_setup 1 +mat_queue_mode 2",
 "updated": "",
@@ -11003,6 +11463,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-35wSk-tN7q7-h8UCJ-oVFmQ-NTivN",
 "vm": null,
 "launch": "-high -novid -tickrate 128 -freq 240 -no-browser",
 "updated": "",
@@ -11025,6 +11486,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-buosy-7QYp6-Wi3Gq-x9Zhy-4e94E",
 "vm": null,
 "launch": "-refresh 360 -d3d9ex +mat_queue_mode 2 -high +cl_threaded_bone_setup 1",
 "updated": "",
@@ -11051,6 +11513,7 @@
 "Offset Z": "-2"
 },
 "code": "CSJO5OzwsDFkxwTvZLHh9mNmsD8qVmr2vjbxqDwGp6hRrB",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-console",
 "updated": "",
@@ -11077,6 +11540,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSLki7PSOTDGnUsVE3aqSjwKsh4KcPrJdV5aTpFw625Vab",
+"old": null,
 "vm": "viewmodel_fov 65; viewmodel_offset_x 2.5; viewmodel_offset_y -2; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -novid -allow_third_party_software",
 "updated": "",
@@ -11103,6 +11567,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSUxjvBKxbaTKG5sfdufqzDvzeAiaTuveQmT6XFOvWmvAc",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -11125,6 +11590,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-NOWqd-ufvU4-A5eB5-Cq8nk-EaVvD",
 "vm": null,
 "launch": "-freq 360 -console +fps_max 400 -allow_third_party_software -mat_queue_mode 2 -cl_forcepreload 0",
 "updated": "",
@@ -11147,6 +11613,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-R3mRF-7CKYG-v58DK-VEZNO-SYjrM",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -11169,6 +11636,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-9UXkz-6ZmaB-35Lza-rkV4C-h3OtQ",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -11195,6 +11663,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSouSkYdNZe4u67ss9E4PovcsMn5tSQDk5RDreYxx3TodP",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-allow_third_party_software",
 "updated": "",
@@ -11217,6 +11686,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-nr9YQ-s47WN-oFAtW-RXVrR-LYtBE",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -11243,6 +11713,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSYWni3uFePv8eeyY7OnjjEzUeucyuoz9BYfSRbDWt75aZ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 +cl_threaded_bone_setup 1",
 "updated": "",
@@ -11269,6 +11740,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS44tQrbM4sQHOtNe58UdB5kDcNfrmB2i2Ucr6d4eWmv9A",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -novid -console",
 "updated": "",
@@ -11295,6 +11767,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSZC4snxBRqYe2PNRkbpjcqRdwXEcahLvu99AJOWJvbUHD",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 240 -novid -console -tickrate 128",
 "updated": "",
@@ -11321,6 +11794,7 @@
 "Offset Z": "-2"
 },
 "code": "CSDVpex5Gi3hbCmwhAp9PerDKdStWnA8Of6HWRuZpSjtxH",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-novid",
 "updated": "",
@@ -11347,6 +11821,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS3r5wO7L7veZc2z4TO2bJASxFEe8NqxywEkKtB6YXRivQ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -11369,6 +11844,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-URwbx-wGDDF-Q2mN4-kbrmE-rQi4D",
 "vm": null,
 "launch": "-freq 360 -console",
 "updated": "",
@@ -11395,6 +11871,7 @@
 "Offset Z": "-2"
 },
 "code": "CSZfSeAsd6ALU8c9XvnurECbCxwB5qnEJOssX25dyiL5TV",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-console -d3d9ex -allow_third_party_software",
 "updated": "",
@@ -11421,6 +11898,7 @@
 "Offset Z": "-2"
 },
 "code": "CSeUGQwjykdjdRr6wOGrpOzoU5pWotmvNUijuVzLtYMHzC",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -11447,6 +11925,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSBRS6SSr9FTLmTGYCUQMav3Euyhq8ND4BPiKLyW6omcqE",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console -high +cl_forcepreload 1 -nod3d9ex -nojoy",
 "updated": "",
@@ -11473,6 +11952,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSGkqqJMuZkO7vW2btkMwkSDVmwON8H3kEnaUn3T8UcteL",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -11495,6 +11975,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-kwKiy-zMcUC-HYZWy-qefXB-F5dhQ",
 "vm": null,
 "launch": "-console -allow_third_party_software",
 "updated": "",
@@ -11517,6 +11998,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-H5h2L-SnFTY-eafei-E6NDB-RCHnK",
 "vm": null,
 "launch": "+exec autoexec.cfg -tickrate 360 -console -novid -allow_third_party_software +clientport 27020 -nojoy",
 "updated": "",
@@ -11539,6 +12021,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-RsToC-ZCzq2-V8e8K-7Zcvu-VY2UO",
 "vm": null,
 "launch": "-console -tickrate 128 -freq 240 -novid +rate 786432 cl_updaterate 128 cl_cmdrate 128 -allow_third_party_software -nojoy -high",
 "updated": "",
@@ -11565,6 +12048,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSzHcyfGcCx2WPTNPiOEf2sPBu2wXfxEUvM3r6d4eWmv9A",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console",
 "updated": "",
@@ -11587,6 +12071,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-yzDzA-F8CRE-m45fA-qGw6P-A4BYN",
 "vm": null,
 "launch": "-novid +fps_max 0 -high -refresh 360 +cl_interp_ratio 2 +cl_interp 0.0310",
 "updated": "",
@@ -11613,6 +12098,7 @@
 "Offset Z": "-2"
 },
 "code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -2",
 "launch": "-language english +fps_max 301 -console +cl_interp_ratio 1",
 "updated": "",
@@ -11635,6 +12121,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-qu4YD-BnDda-4WoLr-6MXAZ-AzZkF",
 "vm": null,
 "launch": "-refresh 240 +mat_queue_mode -1 -tickrate 128+rate 786432 -allow_third_party_software",
 "updated": "",
@@ -11661,6 +12148,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSJ5eyxQ3ZLha4sWPYdAcOGWmd87cTWKXGXFz6GRACUAVR",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5;",
 "launch": "-novid +cl_interp_ratio 1 +cl_interp 1 -language english +rate 786432 +mat_queue_mode 2",
 "updated": "",
@@ -11687,6 +12175,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSwLQx3yUPawRbiPXYNLA4fPTmyAD3tfWuXWLFnUcCrWif",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "+mat_queue_mode 2 +cl_forcepreload 1 -nod3d9ex -freq 360",
 "updated": "",
@@ -11713,6 +12202,7 @@
 "Offset Z": "-2"
 },
 "code": "CSiXCwDHP5uip4bvUsvT7QjWnFATJkiTScdoLYCHGF4vyj",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 1; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -11735,6 +12225,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-x8hM2-rO9Ox-MDm7J-x3Lfo-Kj5BO",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -11757,6 +12248,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-9rYBE-E6QoL-TBQUM-Pt2EB-oCyXD",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -11783,6 +12275,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS964W7Q2kSmtfiFOZCoz5ZQY8MShdwjhVcbjQXGV5bq8E",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 1; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -11805,6 +12298,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-v6zf5-OZekT-PunJJ-FcMEi-Y2syM",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -11827,6 +12321,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-UK5nx-Du5Up-RdrLw-9wQQS-2zzQN",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -11849,6 +12344,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-GKF62-DiSft-nm4Ky-spG5o-aK6FP",
 "vm": null,
 "launch": "-novid -tickrate 128 -freq 240 +mat_queue_mode 2",
 "updated": "",
@@ -11871,6 +12367,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-2mrQc-ZKu3t-xQGqz-CzObL-HBWSH",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -11897,6 +12394,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 +cl_forcepreload 1 -console",
 "updated": "",
@@ -11923,6 +12421,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CStBUFNsubQLc8xKee9kHePBfiCGn5OsMMip4S322dNzvP",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -novid",
 "updated": "",
@@ -11945,6 +12444,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-6axGK-hKpqO-BNHyY-oc74N-3d2pH",
 "vm": null,
 "launch": "-console -novid -freq 240",
 "updated": "",
@@ -11971,6 +12471,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSC5EzTFDAPWp8x5BQ3NqEGV6Ume7UpG6KXJMHADTeOSsc",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -11993,6 +12494,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-CN6Az-V53RN-RZT32-Xwc5j-HAZ2Q",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -12015,6 +12517,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-ZeQp2-EnmfG-uuizv-oQfW8-nCyXD",
 "vm": null,
 "launch": "-novid -tickrate 128 +cl_interp_ratio 1 -console +fps_max 999",
 "updated": "",
@@ -12041,6 +12544,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSwUMsABYrzUrZRzWCEmPZReAzNYeOnS8jMPG4MA7mWisb",
+"old": null,
 "vm": "viewmodel_fov 63; viewmodel_offset_x 1.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-high -freq 360",
 "updated": "",
@@ -12067,6 +12571,7 @@
 "Offset Z": "-2"
 },
 "code": "CSBRBXz4CzBM6Q8raiHdeqU3scdGS8H54F4mxdVcYoekMS",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-novid -console -freq 240 -tickrate 128 -w 1024 -h 768",
 "updated": "",
@@ -12093,6 +12598,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSytWQv3eaeLjmuXWuN3TUAq8kvLpfpABHtE3tWaq25VZA",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -1.5",
 "launch": "+mat_queue_mode 2 +cl_interp_ratio 1 -allow_third_party_software -untrusted",
 "updated": "",
@@ -12115,6 +12621,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-foK5F-etP2s-mxfaJ-xJsf2-cEKeB",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -12137,6 +12644,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-fZZ5u-YjBPX-XpOk3-N6PbP-TA7yD",
 "vm": null,
 "launch": "-freq 360 +mat_disable_fancy_blending 1 +fps_max 300",
 "updated": "",
@@ -12159,6 +12667,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-2MSsD-P9CVO-FA3LK-uivMh-xGCEB",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -12185,6 +12694,7 @@
 "Offset Z": "-2"
 },
 "code": "CS8HQyFqkQbOCTdaOQ9c2Adkh6hK3JN6UoKwiEUnJ4XsbW",
+"old": null,
 "vm": "viewmodel_fov 65; viewmodel_offset_x -0.5; viewmodel_offset_y 1; viewmodel_offset_z -2",
 "launch": "+clientport 27111 -freq 360 -novid -console +fps_max 0 -high +cl_forcepreload 1 +mat_queue_mode 2",
 "updated": "",
@@ -12207,6 +12717,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -12233,6 +12744,7 @@
 "Offset Z": "-2"
 },
 "code": "CSWPGeYajpojH3bbuBd4qQzymN44JiquDNSTUZNxVvGZ2c",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-console -high +cl_interp 0 +cl_interp_ratio 1 +rate 128000 +mat_queue_mode 2 +cl_forcepreload 1",
 "updated": "",
@@ -12259,6 +12771,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSnZ2BUPzC8LFXEC2xvt5RxxQnjWFxdW6GdjjSDEKnGEBb",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -refresh 360",
 "updated": "",
@@ -12281,6 +12794,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-Dm49e-Z5fVp-PQq6S-2QuV4-72kXM",
 "vm": null,
 "launch": "-freq 360",
 "updated": "",
@@ -12303,6 +12817,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-3aJRy-RqLxf-AjSdm-9822W-eNaHK",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -12329,6 +12844,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS22VcDGP9WHxtbHnRByrctrofqN7etzcvZfSHbpFMFifH",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-no-browser -nojoy -nod3d9ex +snd_use_hrtf 0",
 "updated": "",
@@ -12355,6 +12871,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSYMjyDDAYer6yuSwaNudmXVHJYWAhXTXfmJqidcWvtRvR",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-novid -console -high -freq 360",
 "updated": "",
@@ -12377,6 +12894,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-DAyK9-wewCj-ShFuU-O4FE7-jxSyL",
 "vm": null,
 "launch": "-tickrate 128 -freq 240 +rate 786432 +cl_updaterate 128 +cl_cmdrate 128 +cl_interp_ratio 2 +cl_interp 1 +fps_max 300 -novid -language english +exec autoexec.cfg +cl_show_team_equipment +cl_color 4",
 "updated": "",
@@ -12399,6 +12917,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-Ga3Hv-aQ3Su-i6PLJ-nLo7W-7FFdH",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -12425,6 +12944,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSM9yeif5somwBWXz5xPknj5SjSSH6vKEODqo6d4eWmv9A",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-high",
 "updated": "",
@@ -12447,6 +12967,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-j5PN3-m5jw8-avYUO-YEDRy-8bBAA",
 "vm": null,
 "launch": "-console +mat_queue_mode 2 -allow_third_party_software +cl_threaded_bone_setup 1",
 "updated": "",
@@ -12473,6 +12994,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS964W7Q2kSmtfiFOZCoz5ZQY8MShdwjhVcbjQXGV5bq8E",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "+fpx_max 500 -freq 240 -console -tickrate 128 -novid -rate 786432",
 "updated": "",
@@ -12499,6 +13021,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console +exec autoexec.cfg",
 "updated": "",
@@ -12525,6 +13048,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS2r9Zhncuw6SVK7oz3CfxR5fbFn9eNhY2WhJmbGUDGpmT",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -12551,6 +13075,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSGEemBOSKvQ32L8qfO8fdGBMo5rTmbhqkARASfsCo2QVQ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 240 -novid -tickrate 128",
 "updated": "",
@@ -12577,6 +13102,7 @@
 "Offset Z": "-1"
 },
 "code": "CSWPGeYajpojH3bbuBd4qQzymN44JiquDNSTUZNxVvGZ2c",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1",
 "launch": "-freq 360 -console",
 "updated": "",
@@ -12599,6 +13125,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-4uCPp-jsrwu-VP42m-6N5Fk-YnMHA",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -12625,6 +13152,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSDPdf3iOzoBbGvZuUMsFiVniN9p8PPkVXYbESsxjtTSoN",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 1; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -high -novid -nod3d9ex",
 "updated": "",
@@ -12651,6 +13179,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSHqoSU9rLBmFpnKMLaBbdmYcsos9ChaVzbxZ4BbaCVbRe",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console",
 "updated": "",
@@ -12673,6 +13202,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-GWQYF-93OOt-mcpTY-AGoCt-o8veM",
 "vm": null,
 "launch": "-freq 360",
 "updated": "",
@@ -12699,6 +13229,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-processheap -width 1280 -height 960 -freq 360",
 "updated": "",
@@ -12721,6 +13252,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-QKB9N-pqqyO-OX8bw-n78wK-5tbJD",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -12743,6 +13275,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-BMFes-E3jih-QhKSZ-pJAwa-8Bu8O",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -12769,6 +13302,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSwbqnLQs38P3bKYjbyCojVvOMGrD2OXmAWhtpnCvFRm8k",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-high -novid -refresh 280 +mat_queue_mode 2 -d3d9ex -allow_third_party_software",
 "updated": "",
@@ -12795,6 +13329,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS7kot5JkueV3fJyyzoZzpVyWwPATBxs7bUKj9e7SQv5hC",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-allow_third_party_software",
 "updated": "",
@@ -12817,6 +13352,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-HR3cO-FSNO4-upO3A-DrNSn-fBkvN",
 "vm": null,
 "launch": "+cl_interp 0 +voice_mixer_volume 0.9 +fps_max 500",
 "updated": "",
@@ -12839,6 +13375,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-YErOt-mGnte-cTsOQ-AyAcj-3cEBM",
 "vm": null,
 "launch": "-freq 240 -novid -console",
 "updated": "",
@@ -12861,6 +13398,7 @@
 "Частота обновления": "144Hz"
 },
 "code": null,
+"old": "CSGO-me3Mf-RnDYV-SwTZF-EXuaP-TA7yD",
 "vm": null,
 "launch": "-nod3d9ex -nojoy +cl_forcepreload 1 -novid -refresh 144",
 "updated": "",
@@ -12887,6 +13425,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 1.7; viewmodel_offset_y 1; viewmodel_offset_z -1.5",
 "launch": "-novid -freq 240 +cl_interp_ratio 2 -tickrate 128 +fps_max 999 -allow_third_party_software",
 "updated": "",
@@ -12913,6 +13452,7 @@
 "Offset Z": "-2"
 },
 "code": "CSFpbOCySfYKiNUSzsTmBpFFQWhQ7YQbymnoiynXshvmPG",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -2",
 "launch": "+mat_queue_mode 2 -d3d9ex -freq 360 -high",
 "updated": "",
@@ -12939,6 +13479,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS5Ykx7bKMPSYABPowWvzicpQhGTNRfxdGF6dXsfxtqpzA",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 +fps_max 400 -allow_third_party_software -language english",
 "updated": "",
@@ -12965,6 +13506,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSFO2WsMQtJsxC843EoxEjPS6zKQwE6EZ6pRKZ5hXfA88D",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -12987,6 +13529,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-XuJDi-4oyzL-rMcPL-P4akY-FTsFF",
 "vm": null,
 "launch": "-refresh 240 -novid -tickrate 128",
 "updated": "",
@@ -13009,6 +13552,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": "-novid -tickrate 128 +rate 786432 -freq 240 +cl_updaterate 128 +cl_cmdrate 128 +cl_interp_ratio 1 +fps_max 300 -allow_third_party_software",
 "updated": "",
@@ -13035,6 +13579,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS3xqFBaRNiOUwffECuiJJtfOR5LB23c3uwyVWGSjxnRcU",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -console -high -console",
 "updated": "",
@@ -13057,6 +13602,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-wCmZU-3Z3NY-YEVxA-NKumE-ykHyB",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -13079,6 +13625,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-Q294t-Sp5c4-XopOo-msVtK-SBCtG",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -13105,6 +13652,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSbrT2qYGpvHoPEHJjkA3m94phc5hfAooe3woZHMEYCfAd",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -novid -nojoy",
 "updated": "",
@@ -13131,6 +13679,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSmOr3hNKLCFWumRhHPjZztjRPeTnqvJb3LfODD8oE3T4V",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -no-browser -allow_third_party_software",
 "updated": "",
@@ -13153,6 +13702,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-qO6YB-CSB5t-EFjoc-RipmY-EDFND",
 "vm": null,
 "launch": "-freq 360 -console",
 "updated": "",
@@ -13175,6 +13725,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-Dozm3-5PTuS-7Rx4k-xR88j-fKzMM",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -13201,6 +13752,7 @@
 "Offset Z": "-2"
 },
 "code": "CSQSPHowUnbDzW7mjc3xAJAYcbGcDXCTwawyoZubGQYhVP",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -13223,6 +13775,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -13245,6 +13798,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-8LuTR-DmxXj-q2k6V-fSVB4-fzAXB",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -13267,6 +13821,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-ujJkp-aJONm-utRiB-UyuwV-iXkDA",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -13289,6 +13844,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-kWfRB-aYfwL-4fyUt-nSHqQ-WuPcF",
 "vm": null,
 "launch": "-freq 240 -novid -high",
 "updated": "",
@@ -13311,6 +13867,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-PeJWP-5BK8R-Fsbs9-BCiAM-Zt5qB",
 "vm": null,
 "launch": "-novid -nod3d9ex -tickrate 128",
 "updated": "",
@@ -13333,6 +13890,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-EFbr5-aO3AC-O2Kyk-Cu7OE-7FFuA",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -13359,6 +13917,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS242k9xdAmGBuQoY7UaqPcoZOxmzQG7MVLQfiNNq4E2yD",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y -2; viewmodel_offset_z -1.5",
 "launch": "-novid -tickrate 128 -console -freq 240",
 "updated": "",
@@ -13385,6 +13944,7 @@
 "Offset Z": "-2"
 },
 "code": "CSZJB3VUYRtkrTMCxhh5VQjbEuHHmePK7CrVAW7yuKT4PF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -2",
 "launch": "-freq 360 -allow_third_party_software +mat_queue_mode 2 +fps_max 400",
 "updated": "",
@@ -13411,6 +13971,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSXLzTW2FhDHS4qGVZbiTB9LKjusMksX5ZC4uKEBNLUVMT",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -13433,6 +13994,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-NweMb-HbLTu-TTvxf-CqHXD-yTvaL",
 "vm": null,
 "launch": "-novid -freq 240 -console -language english -tickrate 128 +fps_max 400",
 "updated": "",
@@ -13459,6 +14021,7 @@
 "Offset Z": "-2"
 },
 "code": "CSM9yeif5somwBWXz5xPknj5SjSSH6vKEODqo6d4eWmv9A",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -13485,6 +14048,7 @@
 "Offset Z": "-2"
 },
 "code": "CSvfsMCShd5uL4nTGYcUtuSqy4PJRHmCU6UoT9q5FK6DHE",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-console -freq 360 +fps_max 0 +cl_interp_ratio 1",
 "updated": "",
@@ -13507,6 +14071,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": "-freq 240 -novid",
 "updated": "",
@@ -13533,6 +14098,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSNSJNCdduaT7LRPd5V7kkcQS4awhRYKbbkpCK8DkrKxOK",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console +fps_max 400 -allow_third_party_software",
 "updated": "",
@@ -13555,6 +14121,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-XMLTm-Z3VSb-mLzYM-rqMZK-RuXzE",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -13577,6 +14144,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-9WW9p-FQjfv-xpmfj-ZABHV-jW2UO",
 "vm": null,
 "launch": "-freq 240 -novid -tickrate 128 +mat_disable_fancy_blending 1 +fps_max 400 +cl_updaterate 128 +cl_cmdrate 128 -allow_third_party_software",
 "updated": "",
@@ -13603,6 +14171,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSGot6S9PMizPbafdzruAwJjYDzXTWCjfY4JJTjH6qv8FJ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -refresh 360 +cl_interp_ratio 1",
 "updated": "",
@@ -13629,6 +14198,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSFscmuTV5hDEztsry8cLXjfXSBRvkpYSpTFAnYxUrz4Qh",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-allow_third_party_software",
 "updated": "",
@@ -13655,6 +14225,7 @@
 "Offset Z": "-2"
 },
 "code": "CSvUR8XyLzdxbicGxJq8nCWxmtjqMqfhiGJoLujdnTrEPJ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.3; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-freq 360 -console -allow_third_party_software",
 "updated": "",
@@ -13681,6 +14252,7 @@
 "Offset Z": "-1"
 },
 "code": "CSuyNhYFjeRZ9iqdM9twsBQ39TN8v89x5Esrn8Nyj5Gvre",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2; viewmodel_offset_y 2; viewmodel_offset_z -1",
 "launch": null,
 "updated": "",
@@ -13703,6 +14275,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-KmVqx-48e69-356qF-U3zaz-WXvaL",
 "vm": null,
 "launch": "-refresh 360 +mat_queue_mode 2 -d3d9ex",
 "updated": "",
@@ -13729,6 +14302,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSjROUGJQQO8hpvNoN7CQboH7peZhtXEuYujMhhOykUYtY",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 1; viewmodel_offset_y 2; viewmodel_offset_z -1.5",
 "launch": "-novid -freq 240 -tickrate 128",
 "updated": "",
@@ -13755,6 +14329,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS9akEivkL4GQNqcOiuyTWRKywGGtNPCDJvKrYjsLVHyPm",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-novid -nojoy -freq 240 -tickrate 128 -nothreadsockets -maxdownloadsizemb 300 -allow_third_party_software",
 "updated": "",
@@ -13777,6 +14352,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-K2kdb-QemoF-vWT8U-tjxTL-s5eyC",
 "vm": null,
 "launch": "-console -novid -d3d9x",
 "updated": "",
@@ -13799,6 +14375,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-YiTwp-Dh6tH-rNeQY-etAxy-BTabD",
 "vm": null,
 "launch": "-novid -tickrate 128",
 "updated": "",
@@ -13821,6 +14398,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-OFKZZ-mZp9n-KXx4x-2SmEp-jcYHK",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -13847,6 +14425,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSG8q2NUajVN6eR4LTA494HT2OSSMzjU8qCcNXsXDodJQE",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-allow_third_party_software",
 "updated": "",
@@ -13873,6 +14452,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSorOVpvYEZNt59kTszam2vaG5vMmr5e7vKNJymYpSjtxH",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -allow_third_party_software",
 "updated": "",
@@ -13895,6 +14475,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-XnArD-APDQj-4ABVd-R2vAY-cBNfN",
 "vm": null,
 "launch": "-tickrate 128 -freq 240 -novid -high -console +fps_max 300 -nojoy -noaafonts +mat_queue_mode 2 -untrusted -allow_third_party_software",
 "updated": "",
@@ -13917,6 +14498,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-EvvTA-D6U88-mXTHk-acm3G-bkMHA",
 "vm": null,
 "launch": "-novid -freq 240 -tickrate 128 +mat_queue_mode 2",
 "updated": "",
@@ -13943,6 +14525,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CShRKw4iuRavYQumGNHdDN7dsnFhRoENMYG6L4bkXrwZCW",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "+exec autoexec +cl_interp_ratio 1",
 "updated": "",
@@ -13969,6 +14552,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSnBAzYp5uNERqbePBrROJnWAHTV5Lop7nj4yGRzEYpX5R",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -refresh 360 -console",
 "updated": "",
@@ -13995,6 +14579,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS9MGyanz7E5XSzmPWzPfrjRKhbb2kJ2T6Pm88XBaSnGtZ",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -refresh 360 -d3d9ex",
 "updated": "",
@@ -14017,6 +14602,7 @@
 "Частота обновления": "144Hz"
 },
 "code": null,
+"old": "CSGO-qXrGO-47cfw-WS4P9-s8fP4-hif4D",
 "vm": null,
 "launch": "-tickrate 128 -allow_third_party_software -freq 144 -novid 5е -untrusted -nojoy",
 "updated": "",
@@ -14043,6 +14629,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSeEorPhbPSLxrcrApwReyVK5N2KZKVzw26C32PuXb8pqj",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 240 -novid",
 "updated": "",
@@ -14069,6 +14656,7 @@
 "Offset Z": "-2"
 },
 "code": "CS6OpxPO4UFU8MZmxhUAEktdn7DveuEhiX3uru22HzvT7K",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -2",
 "launch": "-novid -freq 360 -high -tickrate 128 +mat_queue_mode 2 fps_max 500",
 "updated": "",
@@ -14091,6 +14679,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-FMUG6-L6HEk-drJoF-u5xhH-pBtdA",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -14117,6 +14706,7 @@
 "Offset Z": "-1.5"
 },
 "code": null,
+"old": "CSGO-MorAq-XySQ7-zxZhY-D8NvK-CFQAK",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -14143,6 +14733,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -novid -console +fps_max 0",
 "updated": "",
@@ -14169,6 +14760,7 @@
 "Offset Z": "-1"
 },
 "code": "CSNKVaehG52BbGmbdDH9a36Xqa82mW7JrVQAGdNWfQZASc",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1",
 "launch": null,
 "updated": "",
@@ -14195,6 +14787,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSAEKdatyxyWi78fN5TjTKEMyJ3P59VHNqrVAW7yuKT4PF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360 -language english -panorama -novid +mat_queue_mode 2 +fps_max 0 +fps_max_menu 0 +clientport 27000",
 "updated": "",
@@ -14221,6 +14814,7 @@
 "Offset Z": "-1"
 },
 "code": "CSbTEaGDR5GhNAifhXfx8dnavVdRCvsLSCeTDvSS8ndJQE",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 1; viewmodel_offset_y 1; viewmodel_offset_z -1",
 "launch": "-freq 360 -console",
 "updated": "",
@@ -14243,6 +14837,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-UUxDb-ACkx7-ViaaF-zHJPd-P4D7K",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -14265,6 +14860,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-tNKL3-nvYRR-MyrEa-Ds9kN-bkWjM",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -14287,6 +14883,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-ySyWm-RO957-VfZJa-YfFU8-XJXvD",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -14313,6 +14910,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 360",
 "updated": "",
@@ -14339,6 +14937,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSGxDp6AnvjbqF8ePWc73uYdqBUDniCDV6sQJ72jcAh3Jc",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -14361,6 +14960,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": "-freq 240 -novid -tickrate 128 -high -noforcemparms -noforcemspd -noforcemaccel -w 1024 -h 768 +rate 786432 +cl_interp 1 +cl_interp_ratio 2",
 "updated": "",
@@ -14387,6 +14987,7 @@
 "Offset Z": "-2"
 },
 "code": "CSXZBBtaiHc4VJ8e7TUDW4VGii9XMNwdUTcNAqZp2e4EdR",
+"old": null,
 "vm": "viewmodel_fov 60; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-freq 360 -console -novid",
 "updated": "",
@@ -14409,6 +15010,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-howNM-B6SXe-4sNZa-2YoCh-fPsFF",
 "vm": null,
 "launch": "-console -freq 360",
 "updated": "",
@@ -14431,6 +15033,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-qP9uJ-x3mSo-MFxBA-boQ6x-WW2wQ",
 "vm": null,
 "launch": "-novid -tickrate 128",
 "updated": "",
@@ -14453,6 +15056,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": null,
 "vm": null,
 "launch": null,
 "updated": "",
@@ -14475,6 +15079,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-nzCfh-GZt8A-NYaWq-MM8qR-TA7yD",
 "vm": null,
 "launch": "-tickrate 128 -novid +cl_interp_ratio 2 +clientport 27010 +mat_queue_mode 2 +fps_max 400 -allow_third_party_software -noforcemaccel -noforcemspd -noforcemparms",
 "updated": "",
@@ -14497,6 +15102,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-8NPe5-SOTZE-Da3Jn-iuYDh-Y2hWA",
 "vm": null,
 "launch": "-novid -refresh 240 -high +cl_interp_ratio 1 +rate 786432 -tickrate 128 -cl_updaterate 128 +fps_max 500 +cl_forcepreload 1",
 "updated": "",
@@ -14523,6 +15129,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS5pW5ThmpH7Omr9ru6ADwrEhq6aJ3NXkfju2JOZMdcFWN",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -14545,6 +15152,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-D7JYc-fwCWJ-wThKn-ReFfT-478WB",
 "vm": null,
 "launch": "-freq 240 -console -novid -high -tickrate 128",
 "updated": "",
@@ -14567,6 +15175,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-6Gidw-ovo4B-NP6X9-YXFQ8-cEU8N",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -14589,6 +15198,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-7fAaw-PYmD7-jnQX5-6Y2KN-bkWjM",
 "vm": null,
 "launch": "-novid -high -tickrate 128 -refresh 240",
 "updated": "",
@@ -14611,6 +15221,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-6CEEv-e2QGr-5Mjrk-VDoBA-btpcG",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -14633,6 +15244,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-niyeb-yLFrz-dNQCR-vmkVv-4jTiA",
 "vm": null,
 "launch": "-novid -tickrate 128 -console",
 "updated": "",
@@ -14659,6 +15271,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-console -freq 360 -novid -high +rate 786432 +fps_max 0",
 "updated": "",
@@ -14681,6 +15294,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-yjocT-nnUkc-vbBXA-GkWdf-cVKrL",
 "vm": null,
 "launch": "+fps_max 0 -nojoy -high -fullscreen +mat_disable_fancy_blending 1 +cl_forcepreload 1 -limitvsconst -forcenovsync +r_dynamic 0 -allow_third_party_software +cl_cmdrate 128 +cl_updaterate 128",
 "updated": "",
@@ -14707,6 +15321,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSRPOr45f3jxb2vdhFTuvSHJCP7LeeFdOu8RsTcXqyCjhj",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-freq 240 -console -novid -tickrate 128",
 "updated": "",
@@ -14729,6 +15344,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-qiCip-cCT4W-JMBmD-OoD4O-DoUCP",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -14751,6 +15367,7 @@
 "Частота обновления": "360Hz"
 },
 "code": null,
+"old": "CSGO-Vbj9F-iiBZ5-OnJAA-7qpfo-VFR7B",
 "vm": null,
 "launch": null,
 "updated": "",
@@ -14773,6 +15390,7 @@
 "Частота обновления": "240Hz"
 },
 "code": null,
+"old": "CSGO-TWsBn-yjOyi-p7jfw-j9JDY-CcfiK",
 "vm": null,
 "launch": "-freq 240 -novid -tickrate 128",
 "updated": "",
@@ -14799,6 +15417,7 @@
 "Offset Z": "-1.5"
 },
 "code": null,
+"old": "CSGO-th6MU-8t6NM-edmzC-pQqwy-BTabD",
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-novid -allow_third_party_software +cl_interp_ratio 1",
 "updated": "",
@@ -14825,6 +15444,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CSNO5oerfPRFLP4AFQrzM7JXVAKefZX5dXM2htphKDFNrh",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "-novid -console -no-browser -tickrate 128 -nojoy -freq 240",
 "updated": "",
@@ -14851,6 +15471,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS6RArBwk7PfVjKTxzqQ5AwL3OpDSVvQSqUtDENB7yu2BY",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
@@ -14877,6 +15498,7 @@
 "Offset Z": "-2"
 },
 "code": "CSd6ESAamKsLWXMn5HzqKdAyNRGczhWyezkrY4BbaCVbRe",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y -2; viewmodel_offset_z -2",
 "launch": "-console -freq 360 -allow_third_party_software +mat_queue_mode 2",
 "updated": "",
@@ -14903,6 +15525,7 @@
 "Offset Z": "-2"
 },
 "code": "CSjUSNNAY5RBt2uVjLwEDEBz9ZBtWnA8Of6HWRuZpSjtxH",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": "-high -novid +cl_interp_ratio 1 +fps_max 300",
 "updated": "",
@@ -14929,6 +15552,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS9N83UjXRAjNRMtFLmQGpAR8qcuhCfByNtBOKTHrWjwLV",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": "+cl_interp_ratio 1",
 "updated": "",
@@ -14955,6 +15579,7 @@
 "Offset Z": "-2"
 },
 "code": "CSvrbwjxvwVJLo7rmhkNU3WH7ZGZMVd5m8PtSc2XshvmPG",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 2; viewmodel_offset_z -2",
 "launch": null,
 "updated": "",
@@ -14981,6 +15606,7 @@
 "Offset Z": "-1.5"
 },
 "code": "CS4zE7LS33auTFmvNqXCBe9ZqvNpiZWHAiQHb9ZmhFnfOL",
+"old": null,
 "vm": "viewmodel_fov 68; viewmodel_offset_x 2.5; viewmodel_offset_y 0; viewmodel_offset_z -1.5",
 "launch": null,
 "updated": "",
