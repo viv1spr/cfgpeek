@@ -1,18 +1,22 @@
 {
  "log": [],
  "sample": {
+  "modified_at": "2026-08-30T07:08:39Z",
+  "original_scheduled_at": "2026-09-08T09:00:00Z",
+  "detailed_stats": true,
+  "serie_id": 10895,
   "tournament": {
    "id": 21767,
    "name": "Group B",
    "type": "offline",
    "country": "CN",
-   "slug": "cs-go-fissure-playground-3-2026-group-b",
+   "region": "ASIA",
    "begin_at": "2026-09-07T23:00:00Z",
    "detailed_stats": true,
    "end_at": "2026-09-10T14:19:00Z",
    "winner_id": null,
    "winner_type": "Team",
-   "region": "ASIA",
+   "slug": "cs-go-fissure-playground-3-2026-group-b",
    "serie_id": 10895,
    "modified_at": "2026-09-13T15:59:45Z",
    "league_id": 5413,
@@ -21,96 +25,9 @@
    "has_bracket": true,
    "live_supported": false
   },
-  "games": [
-   {
-    "complete": false,
-    "id": 228484,
-    "position": 1,
-    "status": "not_started",
-    "length": null,
-    "finished": false,
-    "match_id": 1654291,
-    "winner": {
-     "id": null,
-     "type": "Team"
-    },
-    "begin_at": null,
-    "detailed_stats": true,
-    "end_at": null,
-    "forfeit": false,
-    "winner_type": "Team"
-   },
-   {
-    "complete": false,
-    "id": 228485,
-    "position": 2,
-    "status": "not_started",
-    "length": null,
-    "finished": false,
-    "match_id": 1654291,
-    "winner": {
-     "id": null,
-     "type": "Team"
-    },
-    "begin_at": null,
-    "detailed_stats": true,
-    "end_at": null,
-    "forfeit": false,
-    "winner_type": "Team"
-   },
-   {
-    "complete": false,
-    "id": 228486,
-    "position": 3,
-    "status": "not_started",
-    "length": null,
-    "finished": false,
-    "match_id": 1654291,
-    "winner": {
-     "id": null,
-     "type": "Team"
-    },
-    "begin_at": null,
-    "detailed_stats": true,
-    "end_at": null,
-    "forfeit": false,
-    "winner_type": "Team"
-   }
-  ],
-  "tournament_id": 21767,
-  "number_of_games": 3,
-  "serie_id": 10895,
-  "videogame_title": {
-   "id": 13,
-   "name": "Counter-Strike 2",
-   "slug": "cs-2",
-   "videogame_id": 3
-  },
-  "detailed_stats": true,
-  "scheduled_at": "2026-09-08T09:00:00Z",
-  "match_type": "best_of",
-  "serie": {
-   "id": 10895,
-   "name": "",
-   "year": 2026,
-   "slug": "cs-go-fissure-playground-3-2026",
-   "begin_at": "2026-09-07T23:00:00Z",
-   "end_at": "2026-09-13T12:26:00Z",
-   "winner_id": null,
-   "winner_type": "Team",
-   "modified_at": "2026-09-13T15:59:45Z",
-   "league_id": 5413,
-   "season": "3",
-   "full_name": "Season 3 2026"
-  },
-  "original_scheduled_at": "2026-09-08T09:00:00Z",
-  "forfeit": false,
-  "status": "canceled",
-  "videogame_version": null,
-  "league_id": 5413,
   "winner_id": null,
-  "modified_at": "2026-08-30T07:08:39Z",
-  "draw": false,
+  "videogame_version": null,
+  "rescheduled": false,
   "streams_list": [
    {
     "main": false,
@@ -127,11 +44,121 @@
     "raw_url": "https://www.twitch.tv/fissure_cs_eng"
    }
   ],
+  "videogame": {
+   "id": 3,
+   "name": "Counter-Strike",
+   "slug": "cs-go"
+  },
+  "match_type": "best_of",
+  "videogame_title": {
+   "id": 13,
+   "name": "Counter-Strike 2",
+   "slug": "cs-2",
+   "videogame_id": 3
+  },
+  "league": {
+   "id": 5413,
+   "name": "FISSURE PLAYGROUND",
+   "url": null,
+   "slug": "cs-go-fissure-playground",
+   "modified_at": "2025-06-28T15:01:16Z",
+   "image_url": "https://cdn-api.pandascore.co/images/league/image/5413/fissure_playgrgound_icon_lightmode-png"
+  },
+  "serie": {
+   "id": 10895,
+   "name": "",
+   "year": 2026,
+   "begin_at": "2026-09-07T23:00:00Z",
+   "end_at": "2026-09-13T12:26:00Z",
+   "winner_id": null,
+   "winner_type": "Team",
+   "slug": "cs-go-fissure-playground-3-2026",
+   "modified_at": "2026-09-13T15:59:45Z",
+   "league_id": 5413,
+   "season": "3",
+   "full_name": "Season 3 2026"
+  },
+  "tournament_id": 21767,
+  "status": "canceled",
+  "league_id": 5413,
+  "draw": false,
+  "forfeit": false,
+  "results": [
+   {
+    "score": 0,
+    "team_id": 3249
+   },
+   {
+    "score": 0,
+    "team_id": 124530
+   }
+  ],
+  "games": [
+   {
+    "complete": false,
+    "id": 228484,
+    "position": 1,
+    "status": "not_started",
+    "length": null,
+    "finished": false,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "match_id": 1654291,
+    "begin_at": null,
+    "detailed_stats": true,
+    "end_at": null,
+    "forfeit": false,
+    "winner_type": "Team"
+   },
+   {
+    "complete": false,
+    "id": 228485,
+    "position": 2,
+    "status": "not_started",
+    "length": null,
+    "finished": false,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "match_id": 1654291,
+    "begin_at": null,
+    "detailed_stats": true,
+    "end_at": null,
+    "forfeit": false,
+    "winner_type": "Team"
+   },
+   {
+    "complete": false,
+    "id": 228486,
+    "position": 3,
+    "status": "not_started",
+    "length": null,
+    "finished": false,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "match_id": 1654291,
+    "begin_at": null,
+    "detailed_stats": true,
+    "end_at": null,
+    "forfeit": false,
+    "winner_type": "Team"
+   }
+  ],
+  "scheduled_at": "2026-09-08T09:00:00Z",
   "live": {
    "supported": false,
    "url": null,
    "opens_at": null
   },
+  "winner": null,
+  "id": 1654291,
+  "name": "Upper bracket quarterfinal 4: BIG vs FURIA",
+  "winner_type": "Team",
   "end_at": null,
   "opponents": [
    {
@@ -162,35 +189,8 @@
    }
   ],
   "game_advantage": null,
-  "rescheduled": false,
-  "id": 1654291,
-  "name": "Upper bracket quarterfinal 4: BIG vs FURIA",
   "begin_at": null,
-  "results": [
-   {
-    "score": 0,
-    "team_id": 3249
-   },
-   {
-    "score": 0,
-    "team_id": 124530
-   }
-  ],
-  "winner_type": "Team",
-  "league": {
-   "id": 5413,
-   "name": "FISSURE PLAYGROUND",
-   "url": null,
-   "slug": "cs-go-fissure-playground",
-   "modified_at": "2025-06-28T15:01:16Z",
-   "image_url": "https://cdn-api.pandascore.co/images/league/image/5413/fissure_playgrgound_icon_lightmode-png"
-  },
-  "winner": null,
   "slug": "big-vs-furia-2026-09-08",
-  "videogame": {
-   "id": 3,
-   "name": "Counter-Strike",
-   "slug": "cs-go"
-  }
+  "number_of_games": 3
  }
 }
