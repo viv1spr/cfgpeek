@@ -25,11 +25,12 @@ def parse(t):
     code = m.group(1) if m else None
     if not code:
         m = re.search(r'\b(CS[A-Za-z0-9]{44})\b', t); code = m.group(1) if m else None
+    om = re.search(r"\b(CSGO(?:-[A-Za-z0-9]{5}){5})\b", t)
     vm = re.search(r'<div class="code-console[^"]*">\s*(viewmodel_fov[^<]+)<', t)
     ln = re.search(r'Параметры запуска</div>\s*<div class="aim-page-code">.*?<div class="code-console[^"]*">([^<]*)<', t, re.S)
     up = re.search(r'Обновлено:\s*([^<]+)<', t)
     h1 = re.search(r"<h1[^>]*>(.*?)</h1>", t, re.S)
-    return {"params": d, "code": code, "vm": txt(vm.group(1)) if vm else None, "launch": txt(ln.group(1)) if ln else None,
+    return {"params": d, "code": code, "old": om.group(1) if (om and not code) else None, "vm": txt(vm.group(1)) if vm else None, "launch": txt(ln.group(1)) if ln else None,
             "updated": up.group(1).strip() if up else None, "h1": txt(h1.group(1)) if h1 else None}
 def main():
     prof = json.load(open("data/profiles.json", encoding="utf-8"))
