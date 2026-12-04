@@ -4,146 +4,8 @@
   "429 /csgo/matches/upcoming {'filter[opponent_id]': 3246, 'sort': 'begin_at', 'per_page': 10}"
  ],
  "sample": {
-  "detailed_stats": true,
-  "serie": {
-   "id": 10895,
-   "name": "",
-   "year": 2026,
-   "begin_at": "2026-09-07T23:00:00Z",
-   "end_at": "2026-09-13T12:26:00Z",
-   "winner_id": null,
-   "slug": "cs-go-fissure-playground-3-2026",
-   "winner_type": "Team",
-   "modified_at": "2026-09-13T15:59:45Z",
-   "league_id": 5413,
-   "season": "3",
-   "full_name": "Season 3 2026"
-  },
-  "tournament": {
-   "id": 21767,
-   "name": "Group B",
-   "type": "offline",
-   "country": "CN",
-   "begin_at": "2026-09-07T23:00:00Z",
-   "detailed_stats": true,
-   "end_at": "2026-09-10T14:19:00Z",
-   "winner_id": null,
-   "slug": "cs-go-fissure-playground-3-2026-group-b",
-   "winner_type": "Team",
-   "region": "ASIA",
-   "serie_id": 10895,
-   "modified_at": "2026-09-13T15:59:45Z",
-   "league_id": 5413,
-   "has_bracket": true,
-   "prizepool": null,
-   "tier": "a",
-   "live_supported": false
-  },
-  "results": [
-   {
-    "team_id": 3249,
-    "score": 0
-   },
-   {
-    "team_id": 124530,
-    "score": 0
-   }
-  ],
-  "videogame": {
-   "id": 3,
-   "name": "Counter-Strike",
-   "slug": "cs-go"
-  },
-  "rescheduled": false,
-  "begin_at": null,
-  "forfeit": false,
-  "streams_list": [
-   {
-    "main": false,
-    "language": "en",
-    "embed_url": "https://player.kick.com/fissure_cs_a",
-    "official": false,
-    "raw_url": "https://kick.com/fissure_cs_a"
-   },
-   {
-    "main": true,
-    "language": "en",
-    "embed_url": "https://player.twitch.tv/?channel=fissure_cs_eng",
-    "official": true,
-    "raw_url": "https://www.twitch.tv/fissure_cs_eng"
-   }
-  ],
-  "tournament_id": 21767,
-  "status": "canceled",
-  "game_advantage": null,
-  "end_at": null,
-  "games": [
-   {
-    "complete": false,
-    "id": 228484,
-    "position": 1,
-    "status": "not_started",
-    "length": null,
-    "finished": false,
-    "match_id": 1654291,
-    "begin_at": null,
-    "detailed_stats": true,
-    "end_at": null,
-    "forfeit": false,
-    "winner": {
-     "id": null,
-     "type": "Team"
-    },
-    "winner_type": "Team"
-   },
-   {
-    "complete": false,
-    "id": 228485,
-    "position": 2,
-    "status": "not_started",
-    "length": null,
-    "finished": false,
-    "match_id": 1654291,
-    "begin_at": null,
-    "detailed_stats": true,
-    "end_at": null,
-    "forfeit": false,
-    "winner": {
-     "id": null,
-     "type": "Team"
-    },
-    "winner_type": "Team"
-   },
-   {
-    "complete": false,
-    "id": 228486,
-    "position": 3,
-    "status": "not_started",
-    "length": null,
-    "finished": false,
-    "match_id": 1654291,
-    "begin_at": null,
-    "detailed_stats": true,
-    "end_at": null,
-    "forfeit": false,
-    "winner": {
-     "id": null,
-     "type": "Team"
-    },
-    "winner_type": "Team"
-   }
-  ],
-  "slug": "big-vs-furia-2026-09-08",
-  "live": {
-   "supported": false,
-   "url": null,
-   "opens_at": null
-  },
-  "modified_at": "2026-08-30T07:08:39Z",
-  "league_id": 5413,
-  "winner": null,
-  "serie_id": 10895,
   "original_scheduled_at": "2026-09-08T09:00:00Z",
+  "winner": null,
   "opponents": [
    {
     "type": "Team",
@@ -152,7 +14,7 @@
      "name": "BIG",
      "location": "DE",
      "slug": "big",
-     "modified_at": "2026-11-17T12:47:18Z",
+     "modified_at": "2026-12-03T21:13:47Z",
      "acronym": "BIG",
      "image_url": "https://cdn-api.pandascore.co/images/team/image/3249/600px_big_2020_lightmode.png",
      "dark_mode_image_url": "https://cdn-api.pandascore.co/dark_images/team/dark_image/3249/103px_big_2020_darkmode.png"
@@ -172,11 +34,91 @@
     }
    }
   ],
-  "id": 1654291,
-  "name": "Upper bracket quarterfinal 4: BIG vs FURIA",
-  "number_of_games": 3,
-  "winner_id": null,
+  "detailed_stats": true,
+  "serie": {
+   "id": 10895,
+   "name": "",
+   "year": 2026,
+   "slug": "cs-go-fissure-playground-3-2026",
+   "begin_at": "2026-09-07T23:00:00Z",
+   "end_at": "2026-09-13T12:26:00Z",
+   "winner_id": null,
+   "winner_type": "Team",
+   "modified_at": "2026-09-13T15:59:45Z",
+   "league_id": 5413,
+   "season": "3",
+   "full_name": "Season 3 2026"
+  },
+  "modified_at": "2026-08-30T07:08:39Z",
+  "tournament": {
+   "id": 21767,
+   "name": "Group B",
+   "type": "offline",
+   "country": "CN",
+   "slug": "cs-go-fissure-playground-3-2026-group-b",
+   "begin_at": "2026-09-07T23:00:00Z",
+   "detailed_stats": true,
+   "end_at": "2026-09-10T14:19:00Z",
+   "winner_id": null,
+   "winner_type": "Team",
+   "region": "ASIA",
+   "serie_id": 10895,
+   "modified_at": "2026-09-13T15:59:45Z",
+   "league_id": 5413,
+   "prizepool": null,
+   "tier": "a",
+   "has_bracket": true,
+   "live_supported": false
+  },
+  "videogame": {
+   "id": 3,
+   "name": "Counter-Strike",
+   "slug": "cs-go"
+  },
   "draw": false,
+  "videogame_title": {
+   "id": 13,
+   "name": "Counter-Strike 2",
+   "slug": "cs-2",
+   "videogame_id": 3
+  },
+  "scheduled_at": "2026-09-08T09:00:00Z",
+  "serie_id": 10895,
+  "streams_list": [
+   {
+    "main": false,
+    "language": "en",
+    "embed_url": "https://player.kick.com/fissure_cs_a",
+    "official": false,
+    "raw_url": "https://kick.com/fissure_cs_a"
+   },
+   {
+    "main": true,
+    "language": "en",
+    "embed_url": "https://player.twitch.tv/?channel=fissure_cs_eng",
+    "official": true,
+    "raw_url": "https://www.twitch.tv/fissure_cs_eng"
+   }
+  ],
+  "status": "canceled",
+  "slug": "big-vs-furia-2026-09-08",
+  "results": [
+   {
+    "score": 0,
+    "team_id": 3249
+   },
+   {
+    "score": 0,
+    "team_id": 124530
+   }
+  ],
+  "begin_at": null,
+  "tournament_id": 21767,
+  "game_advantage": null,
+  "match_type": "best_of",
+  "forfeit": false,
+  "league_id": 5413,
+  "end_at": null,
   "league": {
    "id": 5413,
    "name": "FISSURE PLAYGROUND",
@@ -185,15 +127,73 @@
    "modified_at": "2025-06-28T15:01:16Z",
    "image_url": "https://cdn-api.pandascore.co/images/league/image/5413/fissure_playgrgound_icon_lightmode-png"
   },
+  "id": 1654291,
+  "name": "Upper bracket quarterfinal 4: BIG vs FURIA",
+  "number_of_games": 3,
   "winner_type": "Team",
-  "match_type": "best_of",
-  "videogame_version": null,
-  "videogame_title": {
-   "id": 13,
-   "name": "Counter-Strike 2",
-   "slug": "cs-2",
-   "videogame_id": 3
+  "live": {
+   "supported": false,
+   "url": null,
+   "opens_at": null
   },
-  "scheduled_at": "2026-09-08T09:00:00Z"
+  "games": [
+   {
+    "complete": false,
+    "id": 228484,
+    "position": 1,
+    "status": "not_started",
+    "length": null,
+    "finished": false,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "match_id": 1654291,
+    "begin_at": null,
+    "detailed_stats": true,
+    "end_at": null,
+    "forfeit": false,
+    "winner_type": "Team"
+   },
+   {
+    "complete": false,
+    "id": 228485,
+    "position": 2,
+    "status": "not_started",
+    "length": null,
+    "finished": false,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "match_id": 1654291,
+    "begin_at": null,
+    "detailed_stats": true,
+    "end_at": null,
+    "forfeit": false,
+    "winner_type": "Team"
+   },
+   {
+    "complete": false,
+    "id": 228486,
+    "position": 3,
+    "status": "not_started",
+    "length": null,
+    "finished": false,
+    "winner": {
+     "id": null,
+     "type": "Team"
+    },
+    "match_id": 1654291,
+    "begin_at": null,
+    "detailed_stats": true,
+    "end_at": null,
+    "forfeit": false,
+    "winner_type": "Team"
+   }
+  ],
+  "rescheduled": false,
+  "videogame_version": null,
+  "winner_id": null
  }
 }
