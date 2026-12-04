@@ -1048,17 +1048,11 @@ function artHTML(slug){var a=NART[slug];if(!a)return "";var ru=LG()==="ru";
 function artFill(root){root.querySelectorAll('a.post[href*="blog--"] .cv, .article .cv').forEach(function(cv){if(cv.querySelector(".art"))return;var a=cv.closest("a.post"),slug=a?(a.getAttribute("href").split("blog--")[1]||"").replace(/\/.*$/,""):(H().split("--")[1]||"");
  if(!a){var m=(location.pathname.match(/\/blog\/([^\/]+)\//)||[])[1];if(m)slug=m}var h=artHTML(slug);if(h)cv.insertAdjacentHTML("afterbegin",h)})}
 var _route43=route;route=function(){_route43();try{artFill(document.getElementById("app")||document);document.querySelectorAll(".senscalc").forEach(function(r){sensCalc(r)})}catch(e){}};
-/* ===== v44: новогоднее оформление (1 дек – 14 янв) ===== */
-(function(){var d=new Date(),m=d.getMonth(),on=m===11||(m===0&&d.getDate()<=14);if(!on||window.__NY||navigator.webdriver)return;window.__NY=1;
- var yr=m===11?d.getFullYear()+1:d.getFullYear(),L={ru:"С наступающим "+yr,en:"Happy New Year "+yr,de:"Frohes neues Jahr "+yr,es:"Feliz Año Nuevo "+yr,pt:"Feliz Ano Novo "+yr,fr:"Bonne année "+yr,pl:"Szczęśliwego Nowego Roku "+yr,tr:"Mutlu yıllar "+yr,uk:"З Новим "+yr+" роком",zh:yr+" 新年快乐"};
- if(m===11&&(L.ru="С наступающим "+yr+"!"),m===0)L.ru="С Новым "+yr+" годом!";
- document.documentElement.classList.add("ny");
- var hd=document.querySelector(".hd");if(hd&&!hd.querySelector(".ny-g")){var g='<div class="ny-g" aria-hidden="true">';for(var i=0;i<40;i++)g+='<i style="--d:'+((i*0.37)%2.4).toFixed(2)+'s"></i>';hd.insertAdjacentHTML("beforeend",g+'</div>')}
- var lg=document.querySelector(".hd .logo");if(lg&&!lg.querySelector(".ny-hat"))lg.insertAdjacentHTML("beforeend",'<svg class="ny-hat" viewBox="0 0 40 34" aria-hidden="true"><path d="M3 27 L23 3 L36 22 Z" fill="#d4231c"/><rect x="1" y="24" width="30" height="8" rx="2" fill="#efe6d0"/><circle cx="36" cy="22" r="4.5" fill="#efe6d0"/></svg>');
- window.__NYL=L;
+/* ===== v44: новогодний логотип (1 дек – 14 янв) ===== */
+(function(){var d=new Date(),m=d.getMonth(),on=m===11||(m===0&&d.getDate()<=14);if(!on||window.__NY||(navigator.webdriver&&!window.__NYTEST))return;window.__NY=1;
+ document.querySelectorAll(".logo").forEach(function(lg){if(lg.querySelector(".ny-hat"))return;lg.classList.add("ny-logo");
+  lg.insertAdjacentHTML("beforeend",'<svg class="ny-hat" viewBox="0 0 40 34" aria-hidden="true"><path d="M3 27 L23 3 L36 22 Z" fill="#d4231c"/><rect x="1" y="24" width="30" height="8" fill="#efe6d0"/><rect x="32" y="18" width="8" height="8" fill="#efe6d0"/></svg><span class="ny-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>')})
 })();
-function nyHero(){if(!window.__NYL)return;var h=document.querySelector("#app .hero");if(!h||h.querySelector(".ny-rib"))return;var t=window.__NYL[LG()]||window.__NYL.en;(h.firstElementChild||h).insertAdjacentHTML("afterbegin",'<div class="ny-rib" aria-hidden="true"><span>'+esc(t)+'</span><svg viewBox="-12 -12 24 24" width="22" height="22"><g stroke="#efe6d0" stroke-width="2.2" stroke-linecap="square"><path d="M0-10V10M-10 0H10M-7-7L7 7M-7 7L7-7"/></g><rect x="-2" y="-2" width="4" height="4" fill="#d4231c"/></svg></div>')}
-var _route44=route;route=function(){_route44();try{nyHero()}catch(e){}};
 
 var LN={ru:"Русский",en:"English",pt:"Português",es:"Español",de:"Deutsch",pl:"Polski",tr:"Türkçe",fr:"Français",uk:"Українська",zh:"中文"};
 function langBar(){var s=window.__STATIC;if(!s||!s.langs||s.langs.length<2)return;var path=location.pathname.replace(/^\/[a-z]{2}\//,"/");
